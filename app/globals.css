@@ -74,6 +74,13 @@ button {
   outline-offset: 4px;
 }
 
+a:focus-visible,
+button:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid var(--color-lime);
+  outline-offset: 3px;
+}
+
 .dark-section :focus-visible {
   outline-color: var(--color-lime);
 }
@@ -255,15 +262,18 @@ button {
   font-size: 0.86rem;
   font-weight: 700;
   line-height: 1;
+  box-shadow: 0 1px 2px color-mix(in srgb, currentColor 10%, transparent);
   transition:
     background-color 220ms ease,
     color 220ms ease,
     border-color 220ms ease,
-    transform 220ms var(--ease-out-expo);
+    transform 220ms var(--ease-out-expo),
+    box-shadow 220ms ease;
 }
 
 .btn:hover {
   transform: translateY(-2px);
+  box-shadow: 0 14px 32px -14px rgba(11, 20, 17, 0.45);
 }
 
 .btn:active {
@@ -339,6 +349,15 @@ button {
   line-height: 1.2;
   letter-spacing: 0.04em;
   white-space: nowrap;
+  transition: border-color 200ms ease;
+}
+
+.tag:hover {
+  border-color: currentColor;
+}
+
+.dark-section {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
 }
 
 [dir="rtl"] .tag {
@@ -458,7 +477,7 @@ button {
 
 .hover-rise:hover {
   transform: translateY(-6px);
-  box-shadow: 0 32px 70px -42px rgba(11, 20, 17, 0.5);
+  box-shadow: 0 36px 80px -45px rgba(11, 20, 17, 0.6);
 }
 
 /* ---------- hero motion ---------- */
