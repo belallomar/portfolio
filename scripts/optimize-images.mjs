@@ -26,7 +26,7 @@ const P = {
 const manifest = [
   // Portraits & people
   [`${P.p6}/my_image_as_cover.jpg`, 'portrait/hero.webp', 1400, 84],
-  [`${P.p7}/my_image.jpg`, 'portrait/portrait-suit.webp', 1000, 84],
+  [`${P.p7}/my_image.jpeg`, 'portrait/portrait-suit.webp', 1000, 84],
   [`${P.p6}/image_after_winning_with_college_dean.jpg`, 'portrait/dean-award.webp', 1800, 82],
   [`${P.ieee}/images/Me_Giving_Session_Reveal.jpg`, 'portrait/speaker-ieee.webp', 1400, 84],
   [`${P.p6}/me presenting.jpg`, 'portrait/presenting.webp', 900, 84],
