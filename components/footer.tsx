@@ -32,7 +32,7 @@ export function Footer({ locale }: { locale: Locale }) {
                 </>
               ) : (
                 <>
-                  لنبنِ ما
+                  لنبن ما
                   <br />
                   <span className="italic text-lime">يبقى.</span>
                 </>

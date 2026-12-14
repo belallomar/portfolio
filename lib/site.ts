@@ -43,7 +43,7 @@ export const experience: ExperienceItem[] = [
       },
       {
         en: "Won first place at college level, third place across 18 universities, and a 150,000 EGP research grant; co-authored a peer-reviewed paper.",
-        ar: "فزت بالمركز الأول على مستوى الكلية والثالث بين ١٨ جامعة ومنحة بحثية ١٥٠ ألف جنيه؛ وشاركت في تأليف ورقة محكّمة.",
+        ar: "فزت بالمركز الأول على مستوى الكلية والثالث بين ١٨ جامعة ومنحة بحثية ١٥٠ ألف جنيه؛ وشاركت في تأليف ورقة محكمة.",
       },
     ],
     tags: ["Unity", "C#", "Python", "YOLOv9", "A*", "Q-learning", "LiDAR"],
@@ -55,12 +55,12 @@ export const experience: ExperienceItem[] = [
     location: { en: "Alexandria, Egypt", ar: "الإسكندرية، مصر" },
     summary: {
       en: "Co-built a technical community from zero with a quality-first admissions model, a year-long curriculum, and a university-wide competition.",
-      ar: "شاركت في بناء مجتمع تقني من الصفر بنموذج قبول يضع الجودة أولاً، ومنهج يمتد عاماً، ومسابقة على مستوى الجامعة.",
+      ar: "شاركت في بناء مجتمع تقني من الصفر بنموذج قبول يضع الجودة أولا، ومنهج يمتد عاما، ومسابقة على مستوى الجامعة.",
     },
     bullets: [
       {
         en: "Reviewed 400+ applications and curated a ~150-member cohort focused on depth over volume.",
-        ar: "راجعت أكثر من ٤٠٠ طلب واخترت دفعة من نحو ١٥٠ عضواً تركز على العمق لا العدد.",
+        ar: "راجعت أكثر من ٤٠٠ طلب واخترت دفعة من نحو ١٥٠ عضوا تركز على العمق لا العدد.",
       },
       {
         en: "Selected team heads, supervised technical sessions, and set the club’s learning roadmap from day one to competition day.",
@@ -84,20 +84,20 @@ export const experience: ExperienceItem[] = [
     location: { en: "Suez Canal University", ar: "جامعة قناة السويس" },
     summary: {
       en: "Led a student environmental community through a growth year, then helped take its model into secondary schools across Egypt.",
-      ar: "قدت مجتمعاً بيئياً طلابياً خلال عام نمو، ثم ساعدت في نقل نموذجه إلى المدارس الثانوية في مصر.",
+      ar: "قدت مجتمعا بيئيا طلابيا خلال عام نمو، ثم ساعدت في نقل نموذجه إلى المدارس الثانوية في مصر.",
     },
     bullets: [
       {
         en: "Grew the club from roughly 10 active members to more than 60 through recruitment, sessions, and competition teams.",
-        ar: "وسّعت النادي من نحو ١٠ أعضاء نشطين إلى أكثر من ٦٠ عبر الاستقطاب والجلسات وفرق المسابقات.",
+        ar: "وسعت النادي من نحو ١٠ أعضاء نشطين إلى أكثر من ٦٠ عبر الاستقطاب والجلسات وفرق المسابقات.",
       },
       {
         en: "Completed a week-long leadership bootcamp in facilitation, soft skills, and environmental systems.",
-        ar: "أتممت معسكراً قيادياً لأسبوع في التيسير والمهارات الناعمة والأنظمة البيئية.",
+        ar: "أتممت معسكرا قياديا لأسبوع في التيسير والمهارات الناعمة والأنظمة البيئية.",
       },
       {
         en: "Built partnerships with other clubs and learned how to run a room of people with different abilities and motivations.",
-        ar: "بنيت شراكات مع أندية أخرى وتعلمت إدارة قاعة تضم أشخاصاً بقدرات ودوافع مختلفة.",
+        ar: "بنيت شراكات مع أندية أخرى وتعلمت إدارة قاعة تضم أشخاصا بقدرات ودوافع مختلفة.",
       },
     ],
     tags: ["Leadership", "Environment", "Facilitation", "Partnerships"],
@@ -109,16 +109,16 @@ export const experience: ExperienceItem[] = [
     location: { en: "Alexandria, Egypt", ar: "الإسكندرية، مصر" },
     summary: {
       en: "Started in logistics, earned Golden Member, then moved into the AI group to teach unsupervised learning and compete across the university.",
-      ar: "بدأت في اللوجستيات وحصلت على العضوية الذهبية، ثم انتقلت إلى مجموعة الذكاء الاصطناعي لتدريس التعلم غير الموجّه والمنافسة على مستوى الجامعة.",
+      ar: "بدأت في اللوجستيات وحصلت على العضوية الذهبية، ثم انتقلت إلى مجموعة الذكاء الاصطناعي لتدريس التعلم غير الموجه والمنافسة على مستوى الجامعة.",
     },
     bullets: [
       {
         en: "Planned a full day of logistics for a university-wide competition and supported event operations end to end.",
-        ar: "خططت يوماً كاملاً من اللوجستيات لمسابقة على مستوى الجامعة ودعمت العمليات من البداية للنهاية.",
+        ar: "خططت يوما كاملا من اللوجستيات لمسابقة على مستوى الجامعة ودعمت العمليات من البداية للنهاية.",
       },
       {
         en: "Delivered sessions on K-Means, clustering, and the full unsupervised-learning workflow with animated slides and notebooks.",
-        ar: "قدمت جلسات عن K-Means والتجميع وسير عمل التعلم غير الموجّه بالكامل بشرائح متحركة ودفاتر ملاحظات.",
+        ar: "قدمت جلسات عن K-Means والتجميع وسير عمل التعلم غير الموجه بالكامل بشرائح متحركة ودفاتر ملاحظات.",
       },
       {
         en: "Won first place across the university in the IEEE diabetes-prediction competition.",
@@ -128,18 +128,18 @@ export const experience: ExperienceItem[] = [
     tags: ["IEEE", "K-Means", "Teaching", "Competitions"],
   },
   {
-    role: { en: "Facilitator & Trainer of Trainers", ar: "ميسّر ومدرب مدربين" },
+    role: { en: "Facilitator & Trainer of Trainers", ar: "ميسر ومدرب مدربين" },
     org: { en: "Greenish · with the European Union", ar: "Greenish · بالشراكة مع الاتحاد الأوروبي" },
     period: { en: "2025", ar: "٢٠٢٥" },
     location: { en: "27 governorates, Egypt", ar: "٢٧ محافظة، مصر" },
     summary: {
       en: "Turned dense environmental content into games and sessions for teachers launching green clubs in secondary schools.",
-      ar: "حوّلت المحتوى البيئي الكثيف إلى ألعاب وجلسات لمعلمين يطلقون أندية بيئية في المدارس الثانوية.",
+      ar: "حولت المحتوى البيئي الكثيف إلى ألعاب وجلسات لمعلمين يطلقون أندية بيئية في المدارس الثانوية.",
     },
     bullets: [
       {
         en: "Co-trained 54 teachers — two from each of Egypt’s 27 governorates — on running green clubs.",
-        ar: "شاركت في تدريب ٥٤ معلماً — اثنين من كل محافظة من محافظات مصر الـ٢٧ — على إدارة الأندية البيئية.",
+        ar: "شاركت في تدريب ٥٤ معلما — اثنين من كل محافظة من محافظات مصر الـ٢٧ — على إدارة الأندية البيئية.",
       },
       {
         en: "Owned the energy track: converting raw technical content into playable, teachable activities.",
@@ -147,32 +147,32 @@ export const experience: ExperienceItem[] = [
       },
       {
         en: "Facilitated European Union integration sessions for newcomers from Sudan, focused on belonging and community.",
-        ar: "يسّرت جلسات اندماج للاتحاد الأوروبي للقادمين من السودان، ركزت على الانتماء والمجتمع.",
+        ar: "يسرت جلسات اندماج للاتحاد الأوروبي للقادمين من السودان، ركزت على الانتماء والمجتمع.",
       },
     ],
     tags: ["TOT", "Energy", "Games", "EU programme"],
   },
   {
-    role: { en: "Programming Instructor", ar: "مدرّس برمجة" },
+    role: { en: "Programming Instructor", ar: "مدرس برمجة" },
     org: { en: "iSchool", ar: "iSchool" },
     period: { en: "2024", ar: "٢٠٢٤" },
     location: { en: "Egypt", ar: "مصر" },
     summary: {
       en: "Taught sixth graders their first real programming course and guided them to build complete games from scratch.",
-      ar: "درّست طلاب الصف السادس أول دورة برمجة حقيقية لهم وقدتهم لبناء ألعاب كاملة من الصفر.",
+      ar: "درست طلاب الصف السادس أول دورة برمجة حقيقية لهم وقدتهم لبناء ألعاب كاملة من الصفر.",
     },
     bullets: [
       {
         en: "Handled 40+ students a day across two groups for a two-month programme.",
-        ar: "تعاملت مع أكثر من ٤٠ طالباً يومياً في مجموعتين على مدى برنامج من شهرين.",
+        ar: "تعاملت مع أكثر من ٤٠ طالبا يوميا في مجموعتين على مدى برنامج من شهرين.",
       },
       {
         en: "Each student shipped a final game project, moving from concepts to a working build.",
-        ar: "قدّم كل طالب مشروع لعبة نهائياً، منتقلاً من المفاهيم إلى بناء يعمل.",
+        ar: "قدم كل طالب مشروع لعبة نهائيا، منتقلا من المفاهيم إلى بناء يعمل.",
       },
       {
         en: "Maintained instructor ratings in the 90s throughout the programme.",
-        ar: "حافظت على تقييمات مدرّس في التسعينات طوال البرنامج.",
+        ar: "حافظت على تقييمات مدرس في التسعينات طوال البرنامج.",
       },
     ],
     tags: ["Teaching", "Game design", "Mentoring"],
@@ -197,10 +197,10 @@ export const clubs: Club[] = [
     role: { en: "Vice President", ar: "نائب الرئيس" },
     period: { en: "2023 — 2025", ar: "٢٠٢٣ — ٢٠٢٥" },
     metric: "10 → 60",
-    metricLabel: { en: "members in one growth year", ar: "عضواً في عام نمو واحد" },
+    metricLabel: { en: "members in one growth year", ar: "عضوا في عام نمو واحد" },
     summary: {
       en: "A student environmental community that became a national green-club programme. I joined as a member, left as vice president, and returned as a trainer.",
-      ar: "مجتمع طلابي بيئي تحوّل إلى برنامج وطني للأندية الخضراء. انضممت عضواً، وخرجت نائباً للرئيس، وعدت مدرّباً.",
+      ar: "مجتمع طلابي بيئي تحول إلى برنامج وطني للأندية الخضراء. انضممت عضوا، وخرجت نائبا للرئيس، وعدت مدربا.",
     },
     image: {
       src: "/images/leadership/greenish-club.webp",
@@ -209,9 +209,9 @@ export const clubs: Club[] = [
       alt: { en: "Greenish club members under a large tree", ar: "أعضاء نادي Greenish تحت شجرة كبيرة" },
     },
     highlights: [
-      { en: "Grew the club from 10 to 60+ members", ar: "وسّع النادي من ١٠ إلى أكثر من ٦٠ عضواً" },
+      { en: "Grew the club from 10 to 60+ members", ar: "وسع النادي من ١٠ إلى أكثر من ٦٠ عضوا" },
       { en: "Completed a week-long facilitation bootcamp", ar: "أتم معسكر تيسير لمدة أسبوع" },
-      { en: "Helped train 54 teachers across 27 governorates", ar: "ساعد في تدريب ٥٤ معلماً في ٢٧ محافظة" },
+      { en: "Helped train 54 teachers across 27 governorates", ar: "ساعد في تدريب ٥٤ معلما في ٢٧ محافظة" },
     ],
     accent: "#c9f36a",
   },
@@ -220,10 +220,10 @@ export const clubs: Club[] = [
     role: { en: "Co-founder & Technical Head", ar: "شريك مؤسس ورئيس تقني" },
     period: { en: "2024 — present", ar: "٢٠٢٤ — الآن" },
     metric: "400 → 150",
-    metricLabel: { en: "applicants → curated members", ar: "متقدماً → عضو مختار" },
+    metricLabel: { en: "applicants → curated members", ar: "متقدما → عضو مختار" },
     summary: {
       en: "A quality-first technical community at Suez Canal University. We built the curriculum, the team, and a competition that filled a hall.",
-      ar: "مجتمع تقني يضع الجودة أولاً في جامعة قناة السويس. بنينا المنهج والفريق ومسابقة ملأت القاعة.",
+      ar: "مجتمع تقني يضع الجودة أولا في جامعة قناة السويس. بنينا المنهج والفريق ومسابقة ملأت القاعة.",
     },
     image: {
       src: "/images/leadership/microsoft-golden.webp",
@@ -232,7 +232,7 @@ export const clubs: Club[] = [
       alt: { en: "Microsoft Student Club golden members group photo", ar: "صورة جماعية لأعضاء نادي مايكروسوفت الذهبيين" },
     },
     highlights: [
-      { en: "400 applicants, ~150 accepted", ar: "٤٠٠ متقدم، قُبل نحو ١٥٠" },
+      { en: "400 applicants, ~150 accepted", ar: "٤٠٠ متقدم، قبل نحو ١٥٠" },
       { en: "100-participant university competition", ar: "مسابقة جامعية بـ١٠٠ مشارك" },
       { en: "1,000+ social followers, still running", ar: "أكثر من ١٠٠٠ متابع، وما زال يعمل" },
     ],
@@ -246,7 +246,7 @@ export const clubs: Club[] = [
     metricLabel: { en: "place, university-wide AI competition", ar: "المركز الأول في مسابقة ذكاء اصطناعي جامعية" },
     summary: {
       en: "From Golden Member in logistics to teaching unsupervised learning and winning the branch’s diabetes-prediction challenge.",
-      ar: "من عضو ذهبي في اللوجستيات إلى تدريس التعلم غير الموجّه والفوز بتحدي التنبؤ بالسكري في الفرع.",
+      ar: "من عضو ذهبي في اللوجستيات إلى تدريس التعلم غير الموجه والفوز بتحدي التنبؤ بالسكري في الفرع.",
     },
     image: {
       src: "/images/leadership/ieee-group.webp",
@@ -256,7 +256,7 @@ export const clubs: Club[] = [
     },
     highlights: [
       { en: "Golden Member in logistics", ar: "عضو ذهبي في اللوجستيات" },
-      { en: "Sessions on K-Means & unsupervised learning", ar: "جلسات عن K-Means والتعلم غير الموجّه" },
+      { en: "Sessions on K-Means & unsupervised learning", ar: "جلسات عن K-Means والتعلم غير الموجه" },
       { en: "1st place, IEEE diabetes competition", ar: "المركز الأول في مسابقة السكري بـIEEE" },
     ],
     accent: "#f0b9ff",
@@ -266,25 +266,25 @@ export const clubs: Club[] = [
 export const facilitation = [
   {
     title: { en: "Greenish × European Union", ar: "Greenish × الاتحاد الأوروبي" },
-    role: { en: "Trainer of Trainers & Facilitator", ar: "مدرب مدربين وميسّر" },
+    role: { en: "Trainer of Trainers & Facilitator", ar: "مدرب مدربين وميسر" },
     period: { en: "2025", ar: "٢٠٢٥" },
     metric: "54",
-    metricLabel: { en: "teachers trained across 27 governorates", ar: "معلماً دُرّبوا في ٢٧ محافظة" },
+    metricLabel: { en: "teachers trained across 27 governorates", ar: "معلما دربوا في ٢٧ محافظة" },
     summary: {
       en: "Designed playful energy sessions for teachers launching green clubs in secondary schools, then facilitated EU integration meetings for newcomers from Sudan.",
-      ar: "صممت جلسات طاقة تفاعلية لمعلمين يطلقون أندية بيئية في المدارس الثانوية، ثم يسّرت لقاءات اندماج للاتحاد الأوروبي للقادمين من السودان.",
+      ar: "صممت جلسات طاقة تفاعلية لمعلمين يطلقون أندية بيئية في المدارس الثانوية، ثم يسرت لقاءات اندماج للاتحاد الأوروبي للقادمين من السودان.",
     },
     image: "/images/leadership/greenish-teachers.webp",
   },
   {
     title: { en: "iSchool", ar: "iSchool" },
-    role: { en: "Programming Instructor", ar: "مدرّس برمجة" },
+    role: { en: "Programming Instructor", ar: "مدرس برمجة" },
     period: { en: "2024", ar: "٢٠٢٤" },
     metric: "90s",
-    metricLabel: { en: "instructor ratings across the programme", ar: "تقييمات المدرّس طوال البرنامج" },
+    metricLabel: { en: "instructor ratings across the programme", ar: "تقييمات المدرس طوال البرنامج" },
     summary: {
       en: "Taught 40+ sixth graders a day, across two groups, for two months — ending with each student building a game from scratch.",
-      ar: "درّست أكثر من ٤٠ طالباً في الصف السادس يومياً، في مجموعتين، لمدة شهرين — وانتهى كل طالب ببناء لعبة من الصفر.",
+      ar: "درست أكثر من ٤٠ طالبا في الصف السادس يوميا، في مجموعتين، لمدة شهرين — وانتهى كل طالب ببناء لعبة من الصفر.",
     },
     image: "/images/work/ischool-title.webp",
   },
@@ -296,7 +296,7 @@ export const facilitation = [
     metricLabel: { en: "competitions entered, 1st place in one", ar: "مسابقتان، والمركز الأول في إحداهما" },
     summary: {
       en: "Built animated lessons and notebooks that took members from clustering intuition to a working K-Means pipeline, then coached competition teams.",
-      ar: "بنيت دروساً متحركة ودفاتر ملاحظات تأخذ الأعضاء من حدس التجميع إلى خط عمل K-Means يعمل، ثم دربت فرق المسابقات.",
+      ar: "بنيت دروسا متحركة ودفاتر ملاحظات تأخذ الأعضاء من حدس التجميع إلى خط عمل K-Means يعمل، ثم دربت فرق المسابقات.",
     },
     image: "/images/portrait/speaker-ieee.webp",
   },
@@ -353,7 +353,7 @@ export const awards: Award[] = [
     featured: true,
   },
   {
-    title: { en: "Peer-reviewed publication — Biber", ar: "ورقة بحثية محكّمة — Biber" },
+    title: { en: "Peer-reviewed publication — Biber", ar: "ورقة بحثية محكمة — Biber" },
     org: { en: "Journal of Computing and Communication", ar: "مجلة الحوسبة والاتصالات" },
     year: "2025",
     kind: "publication",
@@ -481,7 +481,7 @@ export const lab: LabItem[] = [
     title: "Gmail AI Reader",
     description: {
       en: "A local-first agent that triages Gmail, rescues legitimate spam, auto-accepts LinkedIn invites, and pings WhatsApp for job offers.",
-      ar: "وكيل محلي يفرز Gmail، وينقذ الرسائل الشرعية من المهملات، ويقبل دعوات LinkedIn، وينبّه واتساب عند عروض العمل.",
+      ar: "وكيل محلي يفرز Gmail، وينقذ الرسائل الشرعية من المهملات، ويقبل دعوات LinkedIn، وينبه واتساب عند عروض العمل.",
     },
     year: "2026",
     href: "https://github.com/belallomar/Gmail_AI_Reader",
@@ -521,7 +521,7 @@ export const lab: LabItem[] = [
     title: "Biber Web Concept",
     description: {
       en: "An early HTML/CSS/JS storefront for the Biber idea, with bike listings, a detail view, and a localStorage cart.",
-      ar: "واجهة متجر مبكرة بـHTML/CSS/JS لفكرة Biber، بقوائم دراجات وصفحة تفاصيل وسلة محفوظة محلياً.",
+      ar: "واجهة متجر مبكرة بـHTML/CSS/JS لفكرة Biber، بقوائم دراجات وصفحة تفاصيل وسلة محفوظة محليا.",
     },
     year: "2024",
     href: "https://github.com/belallomar/Biber_Web_design",
@@ -572,14 +572,14 @@ export const gallery: GalleryItem[] = [
     height: 1350,
     group: "conferences",
     alt: { en: "Close-up of Belal's published research abstract", ar: "صورة مقربة من ملخص البحث المنشور لبلال" },
-    caption: { en: "Biber’s abstract in print — the first public version of the idea.", ar: "ملخص Biber مطبوعاً — أول نسخة علنية من الفكرة." },
+    caption: { en: "Biber’s abstract in print — the first public version of the idea.", ar: "ملخص Biber مطبوعا — أول نسخة علنية من الفكرة." },
   },
   {
     src: "/images/portrait/presenting.webp",
     width: 900,
     height: 1350,
     group: "conferences",
-    alt: { en: "Belal presenting on stage with a microphone", ar: "بلال يقدّم على المسرح بميكروفون" },
+    alt: { en: "Belal presenting on stage with a microphone", ar: "بلال يقدم على المسرح بميكروفون" },
     caption: { en: "Presenting the Biber paper at the conference.", ar: "تقديم ورقة Biber في المؤتمر." },
   },
   {
@@ -620,14 +620,14 @@ export const gallery: GalleryItem[] = [
     height: 1050,
     group: "leadership",
     alt: { en: "Greenish members under a tree", ar: "أعضاء Greenish تحت شجرة" },
-    caption: { en: "Greenish: the community that taught me how to build a room.", ar: "Greenish: المجتمع الذي علّمني كيف أبني غرفة." },
+    caption: { en: "Greenish: the community that taught me how to build a room.", ar: "Greenish: المجتمع الذي علمني كيف أبني غرفة." },
   },
   {
     src: "/images/leadership/greenish-session.webp",
     width: 1800,
     height: 1200,
     group: "leadership",
-    alt: { en: "Belal facilitating a Greenish session for teachers", ar: "بلال ييسّر جلسة Greenish للمعلمين" },
+    alt: { en: "Belal facilitating a Greenish session for teachers", ar: "بلال ييسر جلسة Greenish للمعلمين" },
     caption: { en: "Facilitating the energy track for green-club teachers.", ar: "تيسير مسار الطاقة لمعلمي الأندية البيئية." },
   },
   {
@@ -644,7 +644,7 @@ export const gallery: GalleryItem[] = [
     height: 1050,
     group: "leadership",
     alt: { en: "Greenish club board members", ar: "أعضاء مجلس إدارة نادي Greenish" },
-    caption: { en: "The board that grew the club from 10 to 60+ members.", ar: "المجلس الذي وسّع النادي من ١٠ إلى أكثر من ٦٠ عضواً." },
+    caption: { en: "The board that grew the club from 10 to 60+ members.", ar: "المجلس الذي وسع النادي من ١٠ إلى أكثر من ٦٠ عضوا." },
   },
   {
     src: "/images/leadership/ieee-group.webp",
@@ -692,14 +692,14 @@ export const gallery: GalleryItem[] = [
     height: 720,
     group: "teaching",
     alt: { en: "iSchool Grade 6 session title slide", ar: "شريحة عنوان جلسة الصف السادس في iSchool" },
-    caption: { en: "iSchool Grade 6: the first step into programming for 40+ students a day.", ar: "iSchool الصف السادس: أول خطوة في البرمجة لأكثر من ٤٠ طالباً يومياً." },
+    caption: { en: "iSchool Grade 6: the first step into programming for 40+ students a day.", ar: "iSchool الصف السادس: أول خطوة في البرمجة لأكثر من ٤٠ طالبا يوميا." },
   },
   {
     src: "/images/work/ischool-group-2.webp",
     width: 1280,
     height: 681,
     group: "teaching",
-    alt: { en: "iSchool students with their instructor", ar: "طلاب iSchool مع مدرّسهم" },
+    alt: { en: "iSchool students with their instructor", ar: "طلاب iSchool مع مدرسهم" },
     caption: { en: "The iSchool cohort at the end of the game-building programme.", ar: "دفعة iSchool في نهاية برنامج بناء الألعاب." },
   },
   {
@@ -723,6 +723,6 @@ export const gallery: GalleryItem[] = [
 export const education = {
   degree: { en: "B.Sc. Computer Science", ar: "بكالوريوس علوم الحاسب" },
   school: { en: "Suez Canal University — Faculty of Science", ar: "جامعة قناة السويس — كلية العلوم" },
-  period: { en: "Graduated 2025", ar: "تخرّج ٢٠٢٥" },
+  period: { en: "Graduated 2025", ar: "تخرج ٢٠٢٥" },
   location: { en: "Alexandria, Egypt", ar: "الإسكندرية، مصر" },
 };

@@ -51,7 +51,7 @@ const certificateGallery = [
     },
     caption: {
       en: "CS50x — the course that reset how I think about programming.",
-      ar: "CS50x — الدورة التي غيّرت نظرتي إلى البرمجة.",
+      ar: "CS50x — الدورة التي غيرت نظرتي إلى البرمجة.",
     },
   },
   {
@@ -183,7 +183,7 @@ export default async function AboutPage({
                   <>
                     مهندس بالتدريب.
                     <br />
-                    <span className="italic text-emerald">مفكّر أنظمة</span> بالعادة.
+                    <span className="italic text-emerald">مفكر أنظمة</span> بالعادة.
                   </>
                 )}
               </h1>

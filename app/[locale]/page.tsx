@@ -44,10 +44,10 @@ export default async function HomePage({
 
   const marquee = [
     locale === "en" ? "Autonomous mobility" : "التنقل الذاتي",
-    locale === "en" ? "Applied machine learning" : "تعلّم الآلة التطبيقي",
+    locale === "en" ? "Applied machine learning" : "تعلم الآلة التطبيقي",
     locale === "en" ? "Digital twins" : "التوائم الرقمية",
     locale === "en" ? "NLP & language" : "معالجة اللغة",
-    locale === "en" ? "Reinforcement learning" : "التعلّم المعزز",
+    locale === "en" ? "Reinforcement learning" : "التعلم المعزز",
     locale === "en" ? "Community building" : "بناء المجتمعات",
   ];
 
@@ -73,8 +73,8 @@ export default async function HomePage({
                   </>
                 ) : (
                   <>
-                    أبني أنظمةً <span className="italic text-emerald">تفكّر</span>،{" "}
-                    <span className="italic">تتحرّك</span>، وتتواصل.
+                    أبني أنظمة <span className="italic text-emerald">تفكر</span>،{" "}
+                    <span className="italic">تتحرك</span>، وتتواصل.
                   </>
                 )}
               </h1>
@@ -136,7 +136,7 @@ export default async function HomePage({
 
               <div className="float-slow absolute -left-4 top-[18%] hidden rotate-[-4deg] rounded-xl border border-ink/10 bg-paper-warm px-3.5 py-2.5 shadow-[0_18px_40px_-24px_rgba(11,20,17,0.55)] sm:block">
                 <p className="mono text-[0.5rem] uppercase tracking-[0.18em] text-muted">
-                  {locale === "en" ? "Currently" : "حالياً"}
+                  {locale === "en" ? "Currently" : "حاليا"}
                 </p>
                 <p className="mt-1 text-[0.72rem] font-extrabold">
                   {locale === "en" ? "Founder, Biber" : "مؤسس Biber"}
@@ -215,7 +215,7 @@ export default async function HomePage({
                 alt={
                   locale === "en"
                     ? "Belal presenting his research at a conference"
-                    : "بلال يقدّم بحثه في مؤتمر"
+                    : "بلال يقدم بحثه في مؤتمر"
                 }
                 width={900}
                 height={1350}
@@ -232,7 +232,7 @@ export default async function HomePage({
               <p className="prose-editorial max-w-xl text-pretty">{t.manifesto.body[locale]}</p>
               <div className="border-t border-ink/12 pt-5 md:border-s md:border-t-0 md:ps-8 md:pt-0">
                 <p className="mono text-[0.58rem] uppercase tracking-[0.18em] text-muted">
-                  {locale === "en" ? "Currently" : "حالياً"}
+                  {locale === "en" ? "Currently" : "حاليا"}
                 </p>
                 <p className="mt-2 text-sm font-bold leading-relaxed">
                   {locale === "en"
@@ -307,7 +307,7 @@ export default async function HomePage({
                   alt={
                     locale === "en"
                       ? "Biber hive-mind simulation dashboard showing fleet service, stations, and learned demand"
-                      : "لوحة محاكاة العقل الجماعي في Biber تعرض خدمة الأسطول والمحطات والطلب المتعلّم"
+                      : "لوحة محاكاة العقل الجماعي في Biber تعرض خدمة الأسطول والمحطات والطلب المتعلم"
                   }
                   width={1600}
                   height={704}
@@ -316,7 +316,7 @@ export default async function HomePage({
                 />
                 <div className="flex items-center justify-between gap-4 px-3 pb-1.5 pt-3">
                   <span className="mono text-[0.55rem] uppercase tracking-[0.18em] text-paper/40">
-                    {locale === "en" ? "30-day fleet simulation" : "محاكاة أسطول ٣٠ يوماً"}
+                    {locale === "en" ? "30-day fleet simulation" : "محاكاة أسطول ٣٠ يوما"}
                   </span>
                   <span className="flex items-center gap-1.5 text-[0.62rem] font-bold text-lime">
                     <span className="size-1.5 rounded-full bg-lime" />
@@ -349,7 +349,7 @@ export default async function HomePage({
                   </div>
                   <div className="mt-4 border-t border-white/10 pt-3">
                     <p className="mono text-[0.58rem] uppercase tracking-[0.15em] text-paper/35">
-                      {locale === "en" ? "Peer-reviewed" : "بحث محكّم"}
+                      {locale === "en" ? "Peer-reviewed" : "بحث محكم"}
                     </p>
                     <a
                       href={site.paper}
@@ -483,7 +483,7 @@ export default async function HomePage({
                     : "الأعضاء الذهبيون في نادي مايكروسوفت",
                 metric: "400 → 150",
                 label:
-                  locale === "en" ? "applicants → curated members" : "متقدماً → عضو مختار",
+                  locale === "en" ? "applicants → curated members" : "متقدما → عضو مختار",
                 role:
                   locale === "en" ? "Co-founder & Technical Head" : "شريك مؤسس ورئيس تقني",
                 icon: SparkIcon,
@@ -641,7 +641,7 @@ export default async function HomePage({
                 alt:
                   locale === "en"
                     ? "Belal facilitating a Greenish session"
-                    : "بلال ييسّر جلسة Greenish",
+                    : "بلال ييسر جلسة Greenish",
                 className: "aspect-square md:mt-16",
               },
               {

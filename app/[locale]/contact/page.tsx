@@ -22,7 +22,7 @@ export async function generateMetadata({
   const locale = isLocale(raw) ? raw : "en";
   return buildMetadata({
     locale,
-    title: locale === "en" ? "Contact — Let’s build" : "تواصل — لنبنِ معاً",
+    title: locale === "en" ? "Contact — Let’s build" : "تواصل — لنبن معا",
     description: ui.contact.hero.intro[locale],
     path: "/contact",
   });
@@ -60,11 +60,11 @@ export default async function ContactPage({
           },
           {
             title: "تعاون بحثي",
-            body: "التنقل الذاتي أو تعلّم الأساطيل أو الذكاء الاصطناعي السريري بمسار نشر حقيقي.",
+            body: "التنقل الذاتي أو تعلم الأساطيل أو الذكاء الاصطناعي السريري بمسار نشر حقيقي.",
           },
           {
             title: "مشكلة منتج صعبة",
-            body: "نموذج أولي يحتاج أن يصبح نظاماً — أو نظام يحتاج أن يصبح صادقاً.",
+            body: "نموذج أولي يحتاج أن يصبح نظاما — أو نظام يحتاج أن يصبح صادقا.",
           },
         ];
 
@@ -80,7 +80,7 @@ export default async function ContactPage({
             </>
           ) : (
             <>
-              لنجعل النظام القادم <span className="italic text-emerald">واقعاً.</span>
+              لنجعل النظام القادم <span className="italic text-emerald">واقعا.</span>
             </>
           )
         }
@@ -241,7 +241,7 @@ export default async function ContactPage({
             <div className="relative mt-8 flex flex-wrap items-center justify-between gap-4 rounded-[1.2rem] bg-ink px-5 py-5 text-paper">
               <div>
                 <p className="mono text-[0.55rem] uppercase tracking-[0.14em] text-lime/70">
-                  {locale === "en" ? "Prefer a one-pager?" : "تفضّل صفحة واحدة؟"}
+                  {locale === "en" ? "Prefer a one-pager?" : "تفضل صفحة واحدة؟"}
                 </p>
                 <p className="mt-1 text-[0.8rem] font-semibold">
                   {locale === "en" ? "The résumé is print-ready." : "السيرة جاهزة للطباعة."}

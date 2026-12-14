@@ -58,7 +58,7 @@ export const projects: Project[] = [
     },
     summary: {
       en: "A smart-mobility system that turns any bicycle into a self-riding, sensor-equipped agent — coordinated by a central fleet brain that predicts demand and rebalances itself.",
-      ar: "منظومة تنقل ذكي تحوّل أي دراجة إلى وكيل ذاتي الحركة مزوّد بالحساسات — ينسّقه عقل مركزي يتوقع الطلب ويعيد توزيع الأسطول.",
+      ar: "منظومة تنقل ذكي تحول أي دراجة إلى وكيل ذاتي الحركة مزود بالحساسات — ينسقه عقل مركزي يتوقع الطلب ويعيد توزيع الأسطول.",
     },
     role: { en: "Founder · AI & simulation lead", ar: "المؤسس · قائد الذكاء الاصطناعي والمحاكاة" },
     period: { en: "2023 — present", ar: "٢٠٢٣ — الآن" },
@@ -77,18 +77,18 @@ export const projects: Project[] = [
       src: "/images/projects/biber/prototype-1.webp",
       width: 1400,
       height: 1867,
-      alt: { en: "Biber hardware prototype mounted on a bicycle", ar: "نموذج Biber المثبّت على دراجة" },
+      alt: { en: "Biber hardware prototype mounted on a bicycle", ar: "نموذج Biber المثبت على دراجة" },
     },
     accent: "#c9f36a",
     featured: true,
     overview: [
       {
         en: "In Ismailia, the car is the default. Biber asks a different question: what if the bike became the smarter option — not by building a new bike, but by adding a brain to the one people already own?",
-        ar: "في الإسماعيلية، السيارة هي الخيار الافتراضي. يطرح Biber سؤالاً مختلفاً: ماذا لو أصبحت الدراجة الخيار الأذكى — لا ببناء دراجة جديدة، بل بإضافة عقل إلى الدراجة التي يملكها الناس بالفعل؟",
+        ar: "في الإسماعيلية، السيارة هي الخيار الافتراضي. يطرح Biber سؤالا مختلفا: ماذا لو أصبحت الدراجة الخيار الأذكى — لا ببناء دراجة جديدة، بل بإضافة عقل إلى الدراجة التي يملكها الناس بالفعل؟",
       },
       {
         en: "The system combines a Unity 3D digital twin, an A* routing and obstacle-avoidance stack, YOLOv9 perception with a LiDAR safety envelope, and a central hive-mind dispatcher that handles battery relay handoffs, request chaining, and demand-aware rebalancing.",
-        ar: "يجمع النظام بين توأم رقمي ثلاثي الأبعاد في Unity، وحزمة توجيه A* وتفادي عوائق، ورؤية YOLOv9 مع هامش أمان LiDAR، وموزّع مركزي بعقل جماعي يتولى تسليم البطارية وتسلسل الطلبات وإعادة التوزيع الواعية بالطلب.",
+        ar: "يجمع النظام بين توأم رقمي ثلاثي الأبعاد في Unity، وحزمة توجيه A* وتفادي عوائق، ورؤية YOLOv9 مع هامش أمان LiDAR، وموزع مركزي بعقل جماعي يتولى تسليم البطارية وتسلسل الطلبات وإعادة التوزيع الواعية بالطلب.",
       },
     ],
     challenge: {
@@ -100,28 +100,28 @@ export const projects: Project[] = [
         title: { en: "A city as a simulation", ar: "مدينة كمحاكاة" },
         body: {
           en: "We segmented real Google Maps road layers by colour into roads, pavements, and buildings, then rebuilt the district in Unity with calibrated world dimensions, NavMesh baking, and A* routing. The bike sees a city, not a test plane.",
-          ar: "قسّمنا طبقات خرائط Google الحقيقية حسب اللون إلى طرق وأرصفة ومبانٍ، ثم أعدنا بناء الحي في Unity بأبعاد عالمية معايرة وNavMesh وتوجيه A*. الدراجة ترى مدينة، لا مستوى اختبار.",
+          ar: "قسمنا طبقات خرائط Google الحقيقية حسب اللون إلى طرق وأرصفة ومبان، ثم أعدنا بناء الحي في Unity بأبعاد عالمية معايرة وNavMesh وتوجيه A*. الدراجة ترى مدينة، لا مستوى اختبار.",
         },
       },
       {
         title: { en: "Perception with a safety envelope", ar: "إدراك مع هامش أمان" },
         body: {
           en: "A forward YOLOv9 camera detects people and vehicles and estimates monocular distance from bounding-box width. A side-facing LiDAR adds a 30 m early-warning zone and a 10 m emergency-stop interlock that overrides navigation.",
-          ar: "كاميرا YOLOv9 أمامية تكتشف الناس والمركبات وتقدّر المسافة أحادي العين من عرض الصندوق المحيط. ويضيف LiDAR جانبي منطقة إنذار مبكر عند ٣٠ متراً وقفل توقف طارئ عند ١٠ أمتار يتجاوز الملاحة.",
+          ar: "كاميرا YOLOv9 أمامية تكتشف الناس والمركبات وتقدر المسافة أحادي العين من عرض الصندوق المحيط. ويضيف LiDAR جانبي منطقة إنذار مبكر عند ٣٠ مترا وقفل توقف طارئ عند ١٠ أمتار يتجاوز الملاحة.",
         },
       },
       {
         title: { en: "The hive mind", ar: "العقل الجماعي" },
         body: {
           en: "A central dispatcher assigns the closest bike with enough battery, monitors rider health and danger zones, and executes mid-trip relay handoffs to a second bike when the first cannot finish. Idle bikes move toward stations predicted to need them, using a reward that balances demand against energy cost.",
-          ar: "موزّع مركزي يعيّن أقرب دراجة لديها بطارية كافية، ويراقب سلامة الراكب ومناطق الخطر، وينفّذ تسليماً في منتصف الرحلة إلى دراجة ثانية عندما تعجز الأولى. وتتحرك الدراجات الخاملة نحو المحطات المتوقع احتياجها، بمكافأة توازن بين الطلب وتكلفة الطاقة.",
+          ar: "موزع مركزي يعين أقرب دراجة لديها بطارية كافية، ويراقب سلامة الراكب ومناطق الخطر، وينفذ تسليما في منتصف الرحلة إلى دراجة ثانية عندما تعجز الأولى. وتتحرك الدراجات الخاملة نحو المحطات المتوقع احتياجها، بمكافأة توازن بين الطلب وتكلفة الطاقة.",
         },
       },
       {
-        title: { en: "A 30-day stress test", ar: "اختبار إجهاد لمدة ٣٠ يوماً" },
+        title: { en: "A 30-day stress test", ar: "اختبار إجهاد لمدة ٣٠ يوما" },
         body: {
           en: "The companion 2D simulation compresses a full day into about 60 seconds. It runs 15 bikes, 3 stations, and 60 citizens on a 197×248 city grid, learns hourly demand with tabular Q-learning, and logs every request, abandonment, and battery event.",
-          ar: "تضغط محاكاة 2D المرافقة يوماً كاملاً في نحو ٦٠ ثانية. تشغّل ١٥ دراجة و٣ محطات و٦٠ مواطناً على شبكة مدينة ١٩٧×٢٤٨، وتتعلم الطلب الساعي بـQ-learning جدولي، وتسجل كل طلب وتخلٍّ وحدث بطارية.",
+          ar: "تضغط محاكاة 2D المرافقة يوما كاملا في نحو ٦٠ ثانية. تشغل ١٥ دراجة و٣ محطات و٦٠ مواطنا على شبكة مدينة ١٩٧×٢٤٨، وتتعلم الطلب الساعي بـQ-learning جدولي، وتسجل كل طلب وتخل وحدث بطارية.",
         },
       },
     ],
@@ -136,15 +136,15 @@ export const projects: Project[] = [
       },
       {
         en: "Published in the Journal of Computing and Communication.",
-        ar: "نُشر البحث في مجلة الحوسبة والاتصالات.",
+        ar: "نشر البحث في مجلة الحوسبة والاتصالات.",
       },
       {
         en: "Built and tested a physical prototype with motorized steering, battery pack, LiDAR, and onboard compute.",
-        ar: "بُني واختُبر نموذج مادي بتوجيه محركي وحزمة بطاريات وLiDAR وحوسبة على المتن.",
+        ar: "بني واختبر نموذج مادي بتوجيه محركي وحزمة بطاريات وLiDAR وحوسبة على المتن.",
       },
       {
         en: "The 30-day simulation served 5,182 of 5,184 requests (99.96%) with an online demand MAE of 1.222.",
-        ar: "قدّمت محاكاة الثلاثين يوماً ٥٬١٨٢ من ٥٬١٨٤ طلباً (٩٩٫٩٦٪) بمتوسط خطأ مطلق للطلب ١٫٢٢٢.",
+        ar: "قدمت محاكاة الثلاثين يوما ٥٬١٨٢ من ٥٬١٨٤ طلبا (٩٩٫٩٦٪) بمتوسط خطأ مطلق للطلب ١٫٢٢٢.",
       },
     ],
     quote: {
@@ -185,7 +185,7 @@ export const projects: Project[] = [
         width: 1400,
         height: 1867,
         alt: { en: "Full Biber prototype bicycle", ar: "دراجة Biber الكاملة" },
-        caption: { en: "The full prototype, ready for a street test.", ar: "النموذج الكامل، جاهزاً لاختبار الشارع." },
+        caption: { en: "The full prototype, ready for a street test.", ar: "النموذج الكامل، جاهزا لاختبار الشارع." },
       },
       {
         src: "/images/projects/biber/unity-sim.webp",
@@ -217,77 +217,77 @@ export const projects: Project[] = [
     title: { en: "Hive-Mind Simulation", ar: "محاكاة العقل الجماعي" },
     tagline: {
       en: "A 30-day proving ground for a fleet that learns demand.",
-      ar: "ساحة اختبار لثلاثين يوماً لأسطول يتعلم الطلب.",
+      ar: "ساحة اختبار لثلاثين يوما لأسطول يتعلم الطلب.",
     },
     summary: {
       en: "A self-contained Unity 2D testbed simulating 15 bikes, 3 stations, and 60 citizens across a real city grid — with tabular Q-learning forecasting demand and a central dispatcher keeping service above 99%.",
-      ar: "بيئة اختبار 2D مستقلة في Unity تحاكي ١٥ دراجة و٣ محطات و٦٠ مواطناً على شبكة مدينة حقيقية — مع Q-learning جدولي يتوقع الطلب وموزّع مركزي يحافظ على خدمة تتجاوز ٩٩٪.",
+      ar: "بيئة اختبار 2D مستقلة في Unity تحاكي ١٥ دراجة و٣ محطات و٦٠ مواطنا على شبكة مدينة حقيقية — مع Q-learning جدولي يتوقع الطلب وموزع مركزي يحافظ على خدمة تتجاوز ٩٩٪.",
     },
     role: { en: "Simulation & RL engineer", ar: "مهندس محاكاة وتعلم معزز" },
     period: { en: "2026", ar: "٢٠٢٦" },
     stack: ["Unity", "C#", "A*", "Q-learning", "Python", "Matplotlib"],
     links: [{ type: "github", href: "https://github.com/belallomar/hive-mind-bike-sim-2d" }],
     metrics: [
-      { value: "99.96%", label: { en: "rides served over 30 days", ar: "من الرحلات قُدّمت خلال ٣٠ يوماً" } },
+      { value: "99.96%", label: { en: "rides served over 30 days", ar: "من الرحلات قدمت خلال ٣٠ يوما" } },
       { value: "1.222", label: { en: "online demand MAE", ar: "متوسط الخطأ المطلق للطلب" } },
-      { value: "5,184", label: { en: "requests simulated", ar: "طلباً تمت محاكاته" } },
+      { value: "5,184", label: { en: "requests simulated", ar: "طلبا تمت محاكاته" } },
     ],
     cover: {
       src: "/images/projects/hive/training-30day.webp",
       width: 2080,
       height: 1365,
-      alt: { en: "30-day bike-sharing simulation dashboard", ar: "لوحة محاكاة مشاركة الدراجات لثلاثين يوماً" },
+      alt: { en: "30-day bike-sharing simulation dashboard", ar: "لوحة محاكاة مشاركة الدراجات لثلاثين يوما" },
     },
     accent: "#8fc3ff",
     featured: true,
     overview: [
       {
         en: "Before a fleet can run a city, it has to survive a month. This simulation compresses 30 days into minutes, so dispatch rules, rider patience, battery limits, and demand learning can be tested honestly before hardware is on the street.",
-        ar: "قبل أن يدير الأسطول مدينة، عليه أن يصمد شهراً. تضغط هذه المحاكاة ٣٠ يوماً في دقائق، حتى تُختبر قواعد التوزيع وصبر الركاب وحدود البطارية وتعلّم الطلب بصدق قبل نزول العتاد إلى الشارع.",
+        ar: "قبل أن يدير الأسطول مدينة، عليه أن يصمد شهرا. تضغط هذه المحاكاة ٣٠ يوما في دقائق، حتى تختبر قواعد التوزيع وصبر الركاب وحدود البطارية وتعلم الطلب بصدق قبل نزول العتاد إلى الشارع.",
       },
       {
         en: "It is deliberately self-contained: an OnGUI renderer that works under HDRP without custom sprites, deterministic headless runs, file-sentinel automation, and CSV telemetry for every day.",
-        ar: "وهي مستقلة عمداً: عارض OnGUI يعمل تحت HDRP دون رسوم أو مواد مخصصة، وتشغيلات بلا واجهة قابلة للتكرار، وأتمتة عبر ملفات الإشارة، وبيانات CSV لكل يوم.",
+        ar: "وهي مستقلة عمدا: عارض OnGUI يعمل تحت HDRP دون رسوم أو مواد مخصصة، وتشغيلات بلا واجهة قابلة للتكرار، وأتمتة عبر ملفات الإشارة، وبيانات CSV لكل يوم.",
       },
     ],
     challenge: {
       en: "How do you test a fleet without a fleet? The world needed to be fast enough to run a month, rich enough to expose failure, and honest enough that the results meant something.",
-      ar: "كيف تختبر أسطولاً بلا أسطول؟ كان يجب أن يكون العالم سريعاً بما يكفي لتشغيل شهر، وغنيّاً بما يكفي لكشف الفشل، وصادقاً بما يجعل النتائج ذات معنى.",
+      ar: "كيف تختبر أسطولا بلا أسطول؟ كان يجب أن يكون العالم سريعا بما يكفي لتشغيل شهر، وغنيا بما يكفي لكشف الفشل، وصادقا بما يجعل النتائج ذات معنى.",
     },
     approach: [
       {
         title: { en: "Real map, small world", ar: "خريطة حقيقية، عالم صغير" },
         body: {
           en: "The world is a 197×248 cell city grid with 3 stations (West, Central, East), 15 bikes, and 60 persistent citizens. Requests spawn from 06:00 to 20:00, and a full day ends at 24:00.",
-          ar: "العالم شبكة مدينة ١٩٧×٢٤٨ خلية بثلاث محطات (غرب، وسط، شرق)، و١٥ دراجة، و٦٠ مواطناً دائماً. تظهر الطلبات من ٠٦:٠٠ إلى ٢٠:٠٠، وينتهي اليوم عند ٢٤:٠٠.",
+          ar: "العالم شبكة مدينة ١٩٧×٢٤٨ خلية بثلاث محطات (غرب، وسط، شرق)، و١٥ دراجة، و٦٠ مواطنا دائما. تظهر الطلبات من ٠٦:٠٠ إلى ٢٠:٠٠، وينتهي اليوم عند ٢٤:٠٠.",
         },
       },
       {
         title: { en: "Central intelligence, no bike ego", ar: "ذكاء مركزي، بلا غرور للدراجات" },
         body: {
           en: "Bikes never decide. A central hive mind computes cached 8-neighbour A* paths, drains battery only on autonomous deadheads, models rider patience with deadlines, and routes out-of-map trips to a boundary cell while notifying the nearest station.",
-          ar: "لا تقرر الدراجات أبداً. يحسب عقل مركزي مسارات A* مخزنة بثمانية جيران، ويستهلك البطارية فقط في التنقل الذاتي، ويحاكي صبر الركاب بمواعيد نهائية، ويوجه الرحلات خارج الخريطة إلى خلية حدودية مع إشعار أقرب محطة.",
+          ar: "لا تقرر الدراجات أبدا. يحسب عقل مركزي مسارات A* مخزنة بثمانية جيران، ويستهلك البطارية فقط في التنقل الذاتي، ويحاكي صبر الركاب بمواعيد نهائية، ويوجه الرحلات خارج الخريطة إلى خلية حدودية مع إشعار أقرب محطة.",
         },
       },
       {
-        title: { en: "Learning the rhythm of the city", ar: "تعلّم إيقاع المدينة" },
+        title: { en: "Learning the rhythm of the city", ar: "تعلم إيقاع المدينة" },
         body: {
           en: "A contextual Q-learning model learns hourly pickups per station across 40 pretraining epochs, then updates online as each day unfolds. A 120-minute lookahead feeds rebalancing decisions.",
-          ar: "يتعلم نموذج Q-learning سياقي عدد الرحلات الساعية لكل محطة عبر ٤٠ حقبة تدريب مسبق، ثم يتحدث آنياً مع كل يوم. وتغذي توقعات ١٢٠ دقيقة قرارات إعادة التوزيع.",
+          ar: "يتعلم نموذج Q-learning سياقي عدد الرحلات الساعية لكل محطة عبر ٤٠ حقبة تدريب مسبق، ثم يتحدث آنيا مع كل يوم. وتغذي توقعات ١٢٠ دقيقة قرارات إعادة التوزيع.",
         },
       },
       {
         title: { en: "Proof, not vibes", ar: "إثبات، لا انطباعات" },
         body: {
           en: "Every run writes service metrics, abandoned requests, out-of-map rides, battery levels, and RL error to CSV. Screenshots are captured at fixed simulated times so the visual proof matches the data.",
-          ar: "كل تشغيل يكتب مقاييس الخدمة والطلبات المتروكة والرحلات خارج الخريطة ومستويات البطارية وخطأ التعلم إلى CSV. وتُلتقط اللقطات في أوقات محاكاة ثابتة لتطابق الأدلة البصرية البيانات.",
+          ar: "كل تشغيل يكتب مقاييس الخدمة والطلبات المتروكة والرحلات خارج الخريطة ومستويات البطارية وخطأ التعلم إلى CSV. وتلتقط اللقطات في أوقات محاكاة ثابتة لتطابق الأدلة البصرية البيانات.",
         },
       },
     ],
     results: [
       {
         en: "5,184 requests generated; 5,182 served — a 99.96% service rate across 30 simulated days.",
-        ar: "٥٬١٨٤ طلباً تم توليده؛ ٥٬١٨٢ قُدّم — معدل خدمة ٩٩٫٩٦٪ خلال ٣٠ يوماً محاكى.",
+        ar: "٥٬١٨٤ طلبا تم توليده؛ ٥٬١٨٢ قدم — معدل خدمة ٩٩٫٩٦٪ خلال ٣٠ يوما محاكى.",
       },
       {
         en: "Only 2 requests lost to patience, on days 10 and 29.",
@@ -295,11 +295,11 @@ export const projects: Project[] = [
       },
       {
         en: "452 out-of-map rides routed to boundary cells, with the nearest station notified.",
-        ar: "٤٥٢ رحلة خارج الخريطة وُجهت إلى خلايا حدودية مع إشعار أقرب محطة.",
+        ar: "٤٥٢ رحلة خارج الخريطة وجهت إلى خلايا حدودية مع إشعار أقرب محطة.",
       },
       {
         en: "One stranded bike recovered; average online demand MAE of 1.222 people/hour.",
-        ar: "استُعيدت دراجة واحدة متعطلة؛ ومتوسط الخطأ المطلق للطلب ١٫٢٢٢ شخص/ساعة.",
+        ar: "استعيدت دراجة واحدة متعطلة؛ ومتوسط الخطأ المطلق للطلب ١٫٢٢٢ شخص/ساعة.",
       },
       {
         en: "The morning peak concentrated at West station; the afternoon peak hit all three stations around 16:00–18:00.",
@@ -316,28 +316,28 @@ export const projects: Project[] = [
         width: 1714,
         height: 754,
         alt: { en: "Hive-mind simulation at the afternoon peak", ar: "محاكاة العقل الجماعي في ذروة العصر" },
-        caption: { en: "Afternoon peak: 91 requests, 88 served, 5 bikes moving.", ar: "ذروة العصر: ٩١ طلباً، ٨٨ خُدِمت، ٥ دراجات تتحرك." },
+        caption: { en: "Afternoon peak: 91 requests, 88 served, 5 bikes moving.", ar: "ذروة العصر: ٩١ طلبا، ٨٨ خدمت، ٥ دراجات تتحرك." },
       },
       {
         src: "/images/projects/hive/sim-start.webp",
         width: 1714,
         height: 754,
         alt: { en: "Hive-mind simulation at the start of a day", ar: "محاكاة العقل الجماعي في بداية اليوم" },
-        caption: { en: "Start of day: one request, one served, fourteen idle.", ar: "بداية اليوم: طلب واحد، واحد خُدم، أربع عشرة خاملة." },
+        caption: { en: "Start of day: one request, one served, fourteen idle.", ar: "بداية اليوم: طلب واحد، واحد خدم، أربع عشرة خاملة." },
       },
       {
         src: "/images/projects/hive/sim-midday.webp",
         width: 1714,
         height: 754,
         alt: { en: "Hive-mind simulation at midday", ar: "محاكاة العقل الجماعي في منتصف اليوم" },
-        caption: { en: "Midday: 47 requests, 47 served, 3 out-of-map.", ar: "منتصف اليوم: ٤٧ طلباً، ٤٧ خُدمت، ٣ خارج الخريطة." },
+        caption: { en: "Midday: 47 requests, 47 served, 3 out-of-map.", ar: "منتصف اليوم: ٤٧ طلبا، ٤٧ خدمت، ٣ خارج الخريطة." },
       },
       {
         src: "/images/projects/hive/training-30day.webp",
         width: 2080,
         height: 1365,
-        alt: { en: "30-day training dashboard with demand, MAE, and heatmap", ar: "لوحة تدريب ٣٠ يوماً بالطلب والخطأ والخريطة الحرارية" },
-        caption: { en: "The 30-day dashboard: demand, service, MAE, and hourly heatmap.", ar: "لوحة الثلاثين يوماً: الطلب والخدمة والخطأ والخريطة الحرارية." },
+        alt: { en: "30-day training dashboard with demand, MAE, and heatmap", ar: "لوحة تدريب ٣٠ يوما بالطلب والخطأ والخريطة الحرارية" },
+        caption: { en: "The 30-day dashboard: demand, service, MAE, and hourly heatmap.", ar: "لوحة الثلاثين يوما: الطلب والخدمة والخطأ والخريطة الحرارية." },
       },
     ],
   },
@@ -345,21 +345,21 @@ export const projects: Project[] = [
     slug: "cyberbullying-detector",
     number: "03",
     category: "ai",
-    title: { en: "Cyberbullying Detector", ar: "كاشف التنمّر الإلكتروني" },
+    title: { en: "Cyberbullying Detector", ar: "كاشف التنمر الإلكتروني" },
     tagline: {
       en: "NLP that catches what moderation misses.",
       ar: "معالجة لغة تلتقط ما تفوته الإدارة.",
     },
     summary: {
       en: "An end-to-end text-classification suite comparing TF-IDF + SVM pipelines with a fine-tuned BERT model on 47,692 social-media posts.",
-      ar: "حزمة تصنيف نصوص متكاملة تقارن خطوط TF-IDF + SVM بنموذج BERT مُدقّق على ٤٧٬٦٩٢ منشوراً من وسائل التواصل.",
+      ar: "حزمة تصنيف نصوص متكاملة تقارن خطوط TF-IDF + SVM بنموذج BERT مدقق على ٤٧٬٦٩٢ منشورا من وسائل التواصل.",
     },
     role: { en: "ML engineer", ar: "مهندس تعلم آلة" },
     period: { en: "2024", ar: "٢٠٢٤" },
     stack: ["Python", "scikit-learn", "SMOTE", "TruncatedSVD", "PyTorch", "Hugging Face", "Streamlit"],
     links: [{ type: "github", href: "https://github.com/belallomar/The_Cyber_Pullying_Detector" }],
     metrics: [
-      { value: "47,692", label: { en: "posts analyzed", ar: "منشوراً تم تحليله" } },
+      { value: "47,692", label: { en: "posts analyzed", ar: "منشورا تم تحليله" } },
       { value: "88.27%", label: { en: "BERT accuracy", ar: "دقة BERT" } },
       { value: "0.9039", label: { en: "best F1 score", ar: "أفضل نتيجة F1" } },
     ],
@@ -369,54 +369,54 @@ export const projects: Project[] = [
     overview: [
       {
         en: "Online harm is a language problem at scale. Moderation teams cannot read everything, and keyword filters miss context, sarcasm, and coded language. This project asks how far classical ML and a fine-tuned transformer can go on the same dataset — and where each one breaks.",
-        ar: "الأذى الرقمي مشكلة لغة على نطاق واسع. لا تستطيع فرق الإدارة قراءة كل شيء، وتفوّت فلاتر الكلمات المفتاحية السياق والسخرية واللغة المشفرة. يسأل هذا المشروع إلى أي مدى يمكن أن يصل تعلم الآلة الكلاسيكي ونموذج محوّل مُدقّق على البيانات نفسها — وأين ينكسر كل منهما.",
+        ar: "الأذى الرقمي مشكلة لغة على نطاق واسع. لا تستطيع فرق الإدارة قراءة كل شيء، وتفوت فلاتر الكلمات المفتاحية السياق والسخرية واللغة المشفرة. يسأل هذا المشروع إلى أي مدى يمكن أن يصل تعلم الآلة الكلاسيكي ونموذج محول مدقق على البيانات نفسها — وأين ينكسر كل منهما.",
       },
     ],
     challenge: {
       en: "The dataset is imbalanced across six categories, the positive class is emotionally expensive to miss, and a false positive can silence someone. The job was not just accuracy — it was understanding the trade-off between recall, latency, and review capacity.",
-      ar: "البيانات غير متوازنة عبر ست فئات، وفقدان الحالة الإيجابية مكلف عاطفياً، والإنذار الكاذب قد يُسكت شخصاً. لم تكن المهمة الدقة فقط — بل فهم المقايضة بين الاستدعاء والزمن وسعة المراجعة.",
+      ar: "البيانات غير متوازنة عبر ست فئات، وفقدان الحالة الإيجابية مكلف عاطفيا، والإنذار الكاذب قد يسكت شخصا. لم تكن المهمة الدقة فقط — بل فهم المقايضة بين الاستدعاء والزمن وسعة المراجعة.",
     },
     approach: [
       {
         title: { en: "Dataset and target", ar: "البيانات والهدف" },
         body: {
           en: "47,692 tweets across religion, age, gender, ethnicity, other cyberbullying, and not-cyberbullying. All five harmful categories were mapped to 1; the rest to 0 for binary detection.",
-          ar: "٤٧٬٦٩٢ تغريدة بين الدين والعمر والجنس والعرق وأشكال أخرى والتنمّر غير الموجود. جُمعت الفئات الضارة الخمس إلى ١، والباقي إلى ٠ للكشف الثنائي.",
+          ar: "٤٧٬٦٩٢ تغريدة بين الدين والعمر والجنس والعرق وأشكال أخرى والتنمر غير الموجود. جمعت الفئات الضارة الخمس إلى ١، والباقي إلى ٠ للكشف الثنائي.",
         },
       },
       {
         title: { en: "A classical baseline", ar: "خط أساس كلاسيكي" },
         body: {
           en: "TF-IDF with 5,000 features and an RBF SVM on undersampled classes established a fast, CPU-only baseline at 84.69% accuracy.",
-          ar: "TF-IDF بخمسة آلاف ميزة وSVM بشعاع RBF على فئات مخفّضة أنشأ خط أساس سريعاً على المعالج بدقة ٨٤٫٦٩٪.",
+          ar: "TF-IDF بخمسة آلاف ميزة وSVM بشعاع RBF على فئات مخفضة أنشأ خط أساس سريعا على المعالج بدقة ٨٤٫٦٩٪.",
         },
       },
       {
         title: { en: "Tuned, balanced, compressed", ar: "معاير، متوازن، مضغوط" },
         body: {
           en: "The stronger classical pipeline used 1–3 n-grams, 10,000 features, SMOTE, GridSearchCV, and TruncatedSVD to 300 dimensions — reaching 0.9039 F1 while keeping inference lightweight.",
-          ar: "استخدم الخط الأقوى n-grams من ١ إلى ٣، و١٠ آلاف ميزة، وSMOTE، وGridSearchCV، وTruncatedSVD إلى ٣٠٠ بُعد — فبلغ F1 ٠٫٩٠٣٩ مع إبقاء الاستدلال خفيفاً.",
+          ar: "استخدم الخط الأقوى n-grams من ١ إلى ٣، و١٠ آلاف ميزة، وSMOTE، وGridSearchCV، وTruncatedSVD إلى ٣٠٠ بعد — فبلغ F1 ٠٫٩٠٣٩ مع إبقاء الاستدلال خفيفا.",
         },
       },
       {
-        title: { en: "A transformer, fine-tuned", ar: "محوّل مُدقّق" },
+        title: { en: "A transformer, fine-tuned", ar: "محول مدقق" },
         body: {
           en: "bert-base-uncased was fine-tuned for 3 epochs at lr=2e-5, batch size 8, and max length 128. It produced the best accuracy (88.27%) but showed rising evaluation loss, a clear early-stopping signal.",
-          ar: "دُقّق bert-base-uncased لثلاث حقب بمعدل تعلم 2e-5 وحجم دفعة ٨ وطول أقصى ١٢٨. حقق أفضل دقة (٨٨٫٢٧٪) لكنه أظهر ارتفاع خسارة التقييم، إشارة واضحة للتوقف المبكر.",
+          ar: "دقق bert-base-uncased لثلاث حقب بمعدل تعلم 2e-5 وحجم دفعة ٨ وطول أقصى ١٢٨. حقق أفضل دقة (٨٨٫٢٧٪) لكنه أظهر ارتفاع خسارة التقييم، إشارة واضحة للتوقف المبكر.",
         },
       },
       {
         title: { en: "A usable interface", ar: "واجهة قابلة للاستخدام" },
         body: {
           en: "A Streamlit app lets a reviewer select a model and classify a message, turning the notebooks into a tool instead of a table of numbers.",
-          ar: "يتيح تطبيق Streamlit للمراجع اختيار نموذج وتصنيف رسالة، محوّلاً دفاتر الملاحظات إلى أداة بدلاً من جدول أرقام.",
+          ar: "يتيح تطبيق Streamlit للمراجع اختيار نموذج وتصنيف رسالة، محولا دفاتر الملاحظات إلى أداة بدلا من جدول أرقام.",
         },
       },
     ],
     results: [
       {
         en: "BERT delivered the highest accuracy at 88.27% and weighted F1 of 0.8774.",
-        ar: "قدّم BERT أعلى دقة عند ٨٨٫٢٧٪ وF1 موزون ٠٫٨٧٧٤.",
+        ar: "قدم BERT أعلى دقة عند ٨٨٫٢٧٪ وF1 موزون ٠٫٨٧٧٤.",
       },
       {
         en: "The tuned SVM + SMOTE pipeline reached the best F1 (0.9039) with far lower inference cost.",
@@ -424,7 +424,7 @@ export const projects: Project[] = [
       },
       {
         en: "The comparison makes the real decision explicit: accuracy is not the only production constraint.",
-        ar: "المقارنة تجعل القرار الحقيقي واضحاً: الدقة ليست القيد الوحيد في الإنتاج.",
+        ar: "المقارنة تجعل القرار الحقيقي واضحا: الدقة ليست القيد الوحيد في الإنتاج.",
       },
     ],
     resultTable: {
@@ -435,12 +435,12 @@ export const projects: Project[] = [
       rows: [
         { label: { en: "Baseline SVM", ar: "SVM الأساسي" }, values: ["84.69%", "85.29%", "84.69%", "0.8459"] },
         { label: { en: "Tuned SVM + SMOTE + SVD", ar: "SVM + SMOTE + SVD" }, values: ["84.80%", "89.29%", "91.52%", "0.9039"] },
-        { label: { en: "Fine-tuned BERT", ar: "BERT المُدقّق" }, values: ["88.27%", "87.53%", "88.27%", "0.8774"] },
+        { label: { en: "Fine-tuned BERT", ar: "BERT المدقق" }, values: ["88.27%", "87.53%", "88.27%", "0.8774"] },
       ],
     },
     note: {
       en: "This is a research prototype, not an automated moderation authority. False positives can silence people; any real deployment needs human review, calibration, and an appeal path.",
-      ar: "هذا نموذج بحثي، لا سلطة إدارة آلية. الإنذارات الكاذبة قد تُسكت الناس؛ وأي نشر حقيقي يحتاج مراجعة بشرية ومعايرة ومسار طعن.",
+      ar: "هذا نموذج بحثي، لا سلطة إدارة آلية. الإنذارات الكاذبة قد تسكت الناس؛ وأي نشر حقيقي يحتاج مراجعة بشرية ومعايرة ومسار طعن.",
     },
     gallery: [],
   },
@@ -455,7 +455,7 @@ export const projects: Project[] = [
     },
     summary: {
       en: "A classification pipeline built for the IEEE Suez Canal University challenge — outlier filtering, SMOTEENN balancing, and a tuned Random Forest wrapped in bagging to 97.22% test accuracy.",
-      ar: "خط تصنيف بُني لتحدي IEEE بجامعة قناة السويس — تصفية القيم الشاذة، وموازنة SMOTEENN، وغابة عشوائية معايرة داخل تجميع، بدقة اختبار ٩٧٫٢٢٪.",
+      ar: "خط تصنيف بني لتحدي IEEE بجامعة قناة السويس — تصفية القيم الشاذة، وموازنة SMOTEENN، وغابة عشوائية معايرة داخل تجميع، بدقة اختبار ٩٧٫٢٢٪.",
     },
     role: { en: "ML engineer", ar: "مهندس تعلم آلة" },
     period: { en: "2024", ar: "٢٠٢٤" },
@@ -472,40 +472,40 @@ export const projects: Project[] = [
     overview: [
       {
         en: "The IEEE SCU challenge asked students across the university to build the strongest diabetes-prediction model on a small clinical dataset. The winning approach was not a bigger model — it was careful cleaning, balanced resampling, and an ensemble that refused to miss a positive case.",
-        ar: "طلب تحدي IEEE من طلاب الجامعة بناء أقوى نموذج للتنبؤ بالسكري على بيانات سريرية صغيرة. لم يكن النهج الفائز نموذجاً أكبر — بل تنظيف دقيق، وإعادة معايرة متوازنة، وتجميع يرفض تفويت حالة إيجابية.",
+        ar: "طلب تحدي IEEE من طلاب الجامعة بناء أقوى نموذج للتنبؤ بالسكري على بيانات سريرية صغيرة. لم يكن النهج الفائز نموذجا أكبر — بل تنظيف دقيق، وإعادة معايرة متوازنة، وتجميع يرفض تفويت حالة إيجابية.",
       },
     ],
     challenge: {
       en: "768 records, eight features, class imbalance, and extreme tail values. In a clinical screen, a false negative is more expensive than a false positive — so recall mattered as much as accuracy.",
-      ar: "٧٦٨ سجلاً وثماني ميزات وعدم توازن طبقي وقيم متطرفة. في الفحص السريري، السلبية الكاذبة أغلى من الإيجابية الكاذبة — لذا كان الاستدعاء مهماً كالدقة.",
+      ar: "٧٦٨ سجلا وثماني ميزات وعدم توازن طبقي وقيم متطرفة. في الفحص السريري، السلبية الكاذبة أغلى من الإيجابية الكاذبة — لذا كان الاستدعاء مهما كالدقة.",
     },
     approach: [
       {
-        title: { en: "Clean the tails first", ar: "نظّف الأطراف أولاً" },
+        title: { en: "Clean the tails first", ar: "نظف الأطراف أولا" },
         body: {
           en: "Filtered 14 rows with Pregnancies > 12.5 and 2 rows with BMI ≥ 59, leaving 752 records. Extreme values distort split thresholds and synthetic interpolation.",
-          ar: "صُفّيت ١٤ صفاً بحمل > ١٢٫٥ وصفّان بمؤشر كتلة ≥ ٥٩، تاركة ٧٥٢ سجلاً. القيم المتطرفة تشوّه حدود التقسيم والاستيفاء الاصطناعي.",
+          ar: "صفيت ١٤ صفا بحمل > ١٢٫٥ وصفان بمؤشر كتلة ≥ ٥٩، تاركة ٧٥٢ سجلا. القيم المتطرفة تشوه حدود التقسيم والاستيفاء الاصطناعي.",
         },
       },
       {
-        title: { en: "Balance, then split", ar: "وازن، ثم قسّم" },
+        title: { en: "Balance, then split", ar: "وازن، ثم قسم" },
         body: {
           en: "SMOTEENN combined oversampling with edited-nearest-neighbour cleaning, producing 538 samples (308 positive, 230 negative), then an 80/20 stratified split.",
-          ar: "جمع SMOTEENN بين زيادة العينات وتنظيف الجار الأقرب المعدّل، منتجاً ٥٣٨ عينة (٣٠٨ إيجابية، ٢٣٠ سلبية)، ثم تقسيم طبقي ٨٠/٢٠.",
+          ar: "جمع SMOTEENN بين زيادة العينات وتنظيف الجار الأقرب المعدل، منتجا ٥٣٨ عينة (٣٠٨ إيجابية، ٢٣٠ سلبية)، ثم تقسيم طبقي ٨٠/٢٠.",
         },
       },
       {
         title: { en: "Tune the forest", ar: "عاير الغابة" },
         body: {
           en: "A 5-fold GridSearchCV over tree count, depth, split, leaf, and feature strategies selected a balanced Random Forest, then a BaggingClassifier of 20 estimators reduced variance.",
-          ar: "اختار GridSearchCV بخمس طيات عبر عدد الأشجار والعمق والتقسيم والأوراق واستراتيجيات الميزات غابة عشوائية متوازنة، ثم قلّل BaggingClassifier بعشرين مقدّراً التباين.",
+          ar: "اختار GridSearchCV بخمس طيات عبر عدد الأشجار والعمق والتقسيم والأوراق واستراتيجيات الميزات غابة عشوائية متوازنة، ثم قلل BaggingClassifier بعشرين مقدرا التباين.",
         },
       },
       {
         title: { en: "Read the confusion matrix", ar: "اقرأ مصفوفة الالتباس" },
         body: {
           en: "The test set had zero false negatives — every positive case was caught — at the cost of three false positives. That is often the right trade in a screening context.",
-          ar: "لم تحتوِ مجموعة الاختبار على أي سلبيات كاذبة — أُمسك بكل حالة إيجابية — مقابل ثلاث إيجابيات كاذبة. غالباً ما تكون هذه المقايضة الصحيحة في سياق الفحص.",
+          ar: "لم تحتو مجموعة الاختبار على أي سلبيات كاذبة — أمسك بكل حالة إيجابية — مقابل ثلاث إيجابيات كاذبة. غالبا ما تكون هذه المقايضة الصحيحة في سياق الفحص.",
         },
       },
     ],
@@ -548,7 +548,7 @@ export const projects: Project[] = [
     title: { en: "Mouslim Ordering", ar: "مطعم مسلم — الطلبات" },
     tagline: {
       en: "An Arabic-first restaurant experience, from menu to kitchen.",
-      ar: "تجربة مطعم عربية أولاً، من القائمة إلى المطبخ.",
+      ar: "تجربة مطعم عربية أولا، من القائمة إلى المطبخ.",
     },
     summary: {
       en: "A full-stack ordering platform for a real Egyptian restaurant: bilingual RTL storefront, cart, accounts, live order timelines, and a role-gated admin dashboard.",
@@ -577,11 +577,11 @@ export const projects: Project[] = [
     overview: [
       {
         en: "Most food-ordering templates treat Arabic as an afterthought: flipped layouts, broken line-height, and menu data invented by a designer. This build starts from the restaurant’s actual printed menu, its real photography, and an RTL-first layout.",
-        ar: "معظم قوالب طلبات الطعام تتعامل مع العربية كفكرة لاحقة: تخطيطات مقلوبة وارتفاعات أسطر مكسورة وبيانات قائمة اخترعها مصمم. يبدأ هذا البناء من قائمة المطعم المطبوعة فعلاً، وصوره الحقيقية، وتخطيط RTL أولاً.",
+        ar: "معظم قوالب طلبات الطعام تتعامل مع العربية كفكرة لاحقة: تخطيطات مقلوبة وارتفاعات أسطر مكسورة وبيانات قائمة اخترعها مصمم. يبدأ هذا البناء من قائمة المطعم المطبوعة فعلا، وصوره الحقيقية، وتخطيط RTL أولا.",
       },
       {
         en: "The platform covers the full loop: browse, cart, checkout, account, order history, and an admin dashboard where staff update status and manage products and categories.",
-        ar: "تغطي المنصة الحلقة الكاملة: التصفح والسلة والدفع والحساب وسجل الطلبات ولوحة إدارة يحدّث فيها الفريق الحالة ويدير المنتجات والفئات.",
+        ar: "تغطي المنصة الحلقة الكاملة: التصفح والسلة والدفع والحساب وسجل الطلبات ولوحة إدارة يحدث فيها الفريق الحالة ويدير المنتجات والفئات.",
       },
     ],
     challenge: {
@@ -590,7 +590,7 @@ export const projects: Project[] = [
     },
     approach: [
       {
-        title: { en: "Real content, RTL first", ar: "محتوى حقيقي، RTL أولاً" },
+        title: { en: "Real content, RTL first", ar: "محتوى حقيقي، RTL أولا" },
         body: {
           en: "Eleven real menu pages, Arabic size labels (وسط، كبير، كبير أوي), Cairo typography, and a warm orange/green/cream brand system. No stock food photography.",
           ar: "إحدى عشرة صفحة قائمة حقيقية، ومسميات أحجام عربية (وسط، كبير، كبير أوي)، وخط Cairo، ونظام ألوان دافئ برتقالي/أخضر/كريمي. لا صور طعام جاهزة.",
@@ -600,21 +600,21 @@ export const projects: Project[] = [
         title: { en: "Accounts that mean something", ar: "حسابات لها معنى" },
         body: {
           en: "Supabase email/password auth with confirmation, protected account pages, order history, live status timelines, and delivery or pickup checkout with validated details.",
-          ar: "مصادقة بريد وكلمة مرور عبر Supabase مع تأكيد، وصفحات حساب محمية، وسجل طلبات، ومتابعة حالة حية، ودفع للتوصيل أو الاستلام ببيانات مُتحقق منها.",
+          ar: "مصادقة بريد وكلمة مرور عبر Supabase مع تأكيد، وصفحات حساب محمية، وسجل طلبات، ومتابعة حالة حية، ودفع للتوصيل أو الاستلام ببيانات متحقق منها.",
         },
       },
       {
         title: { en: "The browser cannot set a price", ar: "المتصفح لا يستطيع تحديد سعر" },
         body: {
           en: "Server-side re-pricing through a SECURITY DEFINER Postgres function. Cart contents are validated and re-priced on the server; the client never supplies a total.",
-          ar: "إعادة تسعير من الخادم عبر دالة Postgres بـSECURITY DEFINER. تُتحقق محتويات السلة وتُسعّر من جديد على الخادم؛ ولا يرسل العميل أي إجمالي.",
+          ar: "إعادة تسعير من الخادم عبر دالة Postgres بـSECURITY DEFINER. تتحقق محتويات السلة وتسعر من جديد على الخادم؛ ولا يرسل العميل أي إجمالي.",
         },
       },
       {
         title: { en: "Admin without the anxiety", ar: "إدارة بلا قلق" },
         body: {
           en: "Role-gated order, product, and category management with filters and search. RLS policies protect every table, and a trigger blocks self-promotion to admin.",
-          ar: "إدارة طلبات ومنتجات وفئات محمية بالأدوار مع فلاتر وبحث. تحمي سياسات RLS كل جدول، ويمنع مشغّل ترقية المستخدم نفسه إلى مدير.",
+          ar: "إدارة طلبات ومنتجات وفئات محمية بالأدوار مع فلاتر وبحث. تحمي سياسات RLS كل جدول، ويمنع مشغل ترقية المستخدم نفسه إلى مدير.",
         },
       },
     ],
@@ -629,7 +629,7 @@ export const projects: Project[] = [
       },
       {
         en: "Admin order-status updates appear immediately in the customer timeline.",
-        ar: "تظهر تحديثات حالة الطلب من الإدارة فوراً في خط زمن العميل.",
+        ar: "تظهر تحديثات حالة الطلب من الإدارة فورا في خط زمن العميل.",
       },
       {
         en: "Zod validation in API routes and equivalent Postgres constraints, plus a mock payment clearly labelled as non-financial.",
@@ -638,7 +638,7 @@ export const projects: Project[] = [
     ],
     note: {
       en: "The payment layer is a labelled mock; a Paymob provider interface is present but intentionally inert. The project is a demonstration, not a live financial system.",
-      ar: "طبقة الدفع تجريبية وموسومة؛ وواجهة مزود Paymob موجودة لكنها معطلة عمداً. المشروع عرض توضيحي، لا نظام مالي حي.",
+      ar: "طبقة الدفع تجريبية وموسومة؛ وواجهة مزود Paymob موجودة لكنها معطلة عمدا. المشروع عرض توضيحي، لا نظام مالي حي.",
     },
     gallery: [
       {
@@ -667,7 +667,7 @@ export const projects: Project[] = [
         width: 1000,
         height: 1173,
         alt: { en: "Brick dining area at Mouslim", ar: "منطقة طعام بالطوب في مطعم مسلم" },
-        caption: { en: "Brand warmth translated into interface colour.", ar: "دفء العلامة مترجماً إلى ألوان الواجهة." },
+        caption: { en: "Brand warmth translated into interface colour.", ar: "دفء العلامة مترجما إلى ألوان الواجهة." },
       },
     ],
   },
@@ -678,11 +678,11 @@ export const projects: Project[] = [
     title: { en: "Sama3ly", ar: "سمعلي" },
     tagline: {
       en: "A voice-first study partner that quizzes you out loud.",
-      ar: "رفيق دراسة صوتي يختبرك بصوت عالٍ.",
+      ar: "رفيق دراسة صوتي يختبرك بصوت عال.",
     },
     summary: {
       en: "An early prototype of an interactive voice learning assistant: Azure OpenAI generates questions, Whisper transcribes spoken answers, and TTS talks back with feedback.",
-      ar: "نموذج مبكر لمساعد تعلم صوتي تفاعلي: يولّد Azure OpenAI الأسئلة، وينسخ Whisper الإجابات المنطوقة، ويعيد TTS التغذية الراجعة صوتاً.",
+      ar: "نموذج مبكر لمساعد تعلم صوتي تفاعلي: يولد Azure OpenAI الأسئلة، وينسخ Whisper الإجابات المنطوقة، ويعيد TTS التغذية الراجعة صوتا.",
     },
     role: { en: "AI engineer · product prototype", ar: "مهندس ذكاء اصطناعي · نموذج منتج" },
     period: { en: "2024", ar: "٢٠٢٤" },
@@ -704,28 +704,28 @@ export const projects: Project[] = [
     ],
     challenge: {
       en: "The loop had to feel like a tutor, not a form: generate a non-repeating question, speak it, record an answer, transcribe it, judge it, explain the gap, and offer a fact — without losing state between Streamlit reruns.",
-      ar: "كان يجب أن تبدو الحلقة كمدرّس لا كنموذج إدخال: توليد سؤال غير متكرر، ونطقه، وتسجيل إجابة، ونسخها، والحكم عليها، وشرح الفجوة، وتقديم معلومة — دون فقدان الحالة بين إعادات Streamlit.",
+      ar: "كان يجب أن تبدو الحلقة كمدرس لا كنموذج إدخال: توليد سؤال غير متكرر، ونطقه، وتسجيل إجابة، ونسخها، والحكم عليها، وشرح الفجوة، وتقديم معلومة — دون فقدان الحالة بين إعادات Streamlit.",
     },
     approach: [
       {
         title: { en: "Question generation", ar: "توليد الأسئلة" },
         body: {
           en: "Azure OpenAI generates a short, clear question on the chosen topic, tracking previous questions in the session to avoid repetition.",
-          ar: "يولّد Azure OpenAI سؤالاً قصيراً وواضحاً عن الموضوع المختار، مع تتبع الأسئلة السابقة في الجلسة لتجنب التكرار.",
+          ar: "يولد Azure OpenAI سؤالا قصيرا وواضحا عن الموضوع المختار، مع تتبع الأسئلة السابقة في الجلسة لتجنب التكرار.",
         },
       },
       {
         title: { en: "Speak, listen, transcribe", ar: "انطق، استمع، انسخ" },
         body: {
           en: "The question is spoken with TTS; the microphone records via sounddevice and soundfile; Whisper large-v3-turbo transcribes the answer through Hugging Face.",
-          ar: "يُنطق السؤال بـTTS؛ ويسجل الميكروفون عبر sounddevice وsoundfile؛ وينسخ Whisper large-v3-turbo الإجابة عبر Hugging Face.",
+          ar: "ينطق السؤال بـTTS؛ ويسجل الميكروفون عبر sounddevice وsoundfile؛ وينسخ Whisper large-v3-turbo الإجابة عبر Hugging Face.",
         },
       },
       {
-        title: { en: "Judge and teach", ar: "احكم وعلّم" },
+        title: { en: "Judge and teach", ar: "احكم وعلم" },
         body: {
           en: "The evaluator marks the answer correct or incorrect, gives three actionable suggestions when wrong, adds a related fact, and lets the learner continue or switch topics.",
-          ar: "يصنّف المقيّم الإجابة صحيحة أو خاطئة، ويعطي ثلاثة اقتراحات قابلة للتنفيذ عند الخطأ، ويضيف معلومة مرتبطة، ويتيح للمتعلم المتابعة أو تغيير الموضوع.",
+          ar: "يصنف المقيم الإجابة صحيحة أو خاطئة، ويعطي ثلاثة اقتراحات قابلة للتنفيذ عند الخطأ، ويضيف معلومة مرتبطة، ويتيح للمتعلم المتابعة أو تغيير الموضوع.",
         },
       },
     ],
@@ -741,7 +741,7 @@ export const projects: Project[] = [
     ],
     note: {
       en: "This is an early prototype, not a production tutor. Streamlit reruns and microphone state make the recording loop experimental; the next step would be a proper state machine and a real audio queue.",
-      ar: "هذا نموذج مبكر، لا مدرّساً إنتاجياً. إعادات Streamlit وحالة الميكروفون تجعل حلقة التسجيل تجريبية؛ والخطوة التالية آلة حالة مناسبة وقائمة صوتية حقيقية.",
+      ar: "هذا نموذج مبكر، لا مدرسا إنتاجيا. إعادات Streamlit وحالة الميكروفون تجعل حلقة التسجيل تجريبية؛ والخطوة التالية آلة حالة مناسبة وقائمة صوتية حقيقية.",
     },
     gallery: [],
   },
@@ -756,7 +756,7 @@ export const projects: Project[] = [
     },
     summary: {
       en: "A five-person project that fine-tuned Llama 3.1 with Unsloth on ~300k real-estate prompts and shipped a Streamlit assistant for apartment search in Egypt.",
-      ar: "مشروع بخمسة أشخاص دقّق Llama 3.1 بـUnsloth على نحو ٣٠٠ ألف استعلام عقاري وأطلق مساعد Streamlit للبحث عن الشقق في مصر.",
+      ar: "مشروع بخمسة أشخاص دقق Llama 3.1 بـUnsloth على نحو ٣٠٠ ألف استعلام عقاري وأطلق مساعد Streamlit للبحث عن الشقق في مصر.",
     },
     role: { en: "ML engineer · team of five", ar: "مهندس تعلم آلة · فريق من خمسة" },
     period: { en: "2024", ar: "٢٠٢٤" },
@@ -765,7 +765,7 @@ export const projects: Project[] = [
     metrics: [
       { value: "300K", label: { en: "training prompts generated", ar: "استعلام تدريبي تم توليده" } },
       { value: "5", label: { en: "person team", ar: "أشخاص في الفريق" } },
-      { value: "8-bit", label: { en: "optimized training", ar: "تدريب محسّن" } },
+      { value: "8-bit", label: { en: "optimized training", ar: "تدريب محسن" } },
     ],
     artwork: "broker",
     accent: "#ffd166",
@@ -773,26 +773,26 @@ export const projects: Project[] = [
     overview: [
       {
         en: "Apartment hunting in Egypt runs on informal brokers and scattered listings. Little Broker (سمسار) explored whether a domain-tuned language model could make search feel like a conversation — “a two-bedroom near the university, under this budget” — instead of twenty open tabs.",
-        ar: "يعتمد البحث عن الشقق في مصر على السماسرة غير الرسميين والإعلانات المتناثرة. استكشف سمسار ما إذا كان نموذج لغوي مخصص يمكن أن يجعل البحث محادثة — «شقة بغرفتين قرب الجامعة في هذا النطاق السعري» — بدلاً من عشرين تبويباً.",
+        ar: "يعتمد البحث عن الشقق في مصر على السماسرة غير الرسميين والإعلانات المتناثرة. استكشف سمسار ما إذا كان نموذج لغوي مخصص يمكن أن يجعل البحث محادثة — «شقة بغرفتين قرب الجامعة في هذا النطاق السعري» — بدلا من عشرين تبويبا.",
       },
     ],
     challenge: {
       en: "The data was messy, the domain was local, and cloud GPU cost was real. The team had to decide between fine-tuning and retrieval, and then make either one run on a budget.",
-      ar: "كانت البيانات فوضوية، والمجال محلياً، وتكلفة GPU السحابية حقيقية. كان على الفريق الاختيار بين التدقيق والاسترجاع، ثم جعل أي منهما يعمل بميزانية محدودة.",
+      ar: "كانت البيانات فوضوية، والمجال محليا، وتكلفة GPU السحابية حقيقية. كان على الفريق الاختيار بين التدقيق والاسترجاع، ثم جعل أي منهما يعمل بميزانية محدودة.",
     },
     approach: [
       {
         title: { en: "Scrape the real market", ar: "اجمع السوق الحقيقي" },
         body: {
           en: "Listings were collected with BeautifulSoup, normalized, and converted into Alpaca-format prompts — generating up to 300,000 training examples across locations, sizes, and budgets.",
-          ar: "جُمعت الإعلانات بـBeautifulSoup، وطُبّعت، وحُوّلت إلى استعلامات بصيغة Alpaca — مولّدة حتى ٣٠٠ ألف مثال تدريبي عبر المواقع والمساحات والميزانيات.",
+          ar: "جمعت الإعلانات بـBeautifulSoup، وطبعت، وحولت إلى استعلامات بصيغة Alpaca — مولدة حتى ٣٠٠ ألف مثال تدريبي عبر المواقع والمساحات والميزانيات.",
         },
       },
       {
-        title: { en: "Fine-tune with Unsloth", ar: "دقّق بـUnsloth" },
+        title: { en: "Fine-tune with Unsloth", ar: "دقق بـUnsloth" },
         body: {
           en: "Llama 3.1 was fine-tuned with Unsloth, Accelerate, PEFT, and bitsandbytes 8-bit optimization to keep training feasible without a dedicated cluster.",
-          ar: "دُقّق Llama 3.1 بـUnsloth وAccelerate وPEFT وتحسين bitsandbytes 8-bit لإبقاء التدريب ممكناً دون عنقود مخصص.",
+          ar: "دقق Llama 3.1 بـUnsloth وAccelerate وPEFT وتحسين bitsandbytes 8-bit لإبقاء التدريب ممكنا دون عنقود مخصص.",
         },
       },
       {
@@ -814,7 +814,7 @@ export const projects: Project[] = [
       },
       {
         en: "A five-person team shipped the model, app, and documentation together.",
-        ar: "فريق من خمسة أشخاص أطلق النموذج والتطبيق والتوثيق معاً.",
+        ar: "فريق من خمسة أشخاص أطلق النموذج والتطبيق والتوثيق معا.",
       },
     ],
     note: {
@@ -836,7 +836,7 @@ export const projects: Project[] = [
       en: "A desktop application for doctor–patient records: role-based login, patient search and profiles, medication alternatives and conflicts, and a patient-facing dashboard.",
       ar: "تطبيق سطح مكتب لسجلات الطبيب والمريض: دخول حسب الدور، وبحث وملفات مرضى، وبدائل أدوية وتعارضات، ولوحة للمريض.",
     },
-    role: { en: "Desktop application developer", ar: "مطوّر تطبيقات سطح مكتب" },
+    role: { en: "Desktop application developer", ar: "مطور تطبيقات سطح مكتب" },
     period: { en: "2023", ar: "٢٠٢٣" },
     stack: ["C#", ".NET", "SQL Server", "WinForms"],
     links: [{ type: "github", href: "https://github.com/belallomar/Mediator" }],
@@ -861,7 +861,7 @@ export const projects: Project[] = [
     ],
     challenge: {
       en: "A clinic record is not a form. It is a permission problem: who can see what, who can change it, and how do you make a doctor’s search fast enough to use during a consultation?",
-      ar: "سجل العيادة ليس نموذجاً. إنه مشكلة صلاحيات: من يرى ماذا، ومن يغيّر، وكيف تجعل بحث الطبيب سريعاً بما يكفي للاستخدام أثناء الكشف؟",
+      ar: "سجل العيادة ليس نموذجا. إنه مشكلة صلاحيات: من يرى ماذا، ومن يغير، وكيف تجعل بحث الطبيب سريعا بما يكفي للاستخدام أثناء الكشف؟",
     },
     approach: [
       {
@@ -872,10 +872,10 @@ export const projects: Project[] = [
         },
       },
       {
-        title: { en: "Doctor workflow first", ar: "سير عمل الطبيب أولاً" },
+        title: { en: "Doctor workflow first", ar: "سير عمل الطبيب أولا" },
         body: {
           en: "Create a patient from the dashboard, search by name or disease, open a profile, and add or remove records without leaving the flow.",
-          ar: "أنشئ مريضاً من اللوحة، وابحث بالاسم أو المرض، وافتح الملف، وأضف أو احذف سجلات دون مغادرة التدفق.",
+          ar: "أنشئ مريضا من اللوحة، وابحث بالاسم أو المرض، وافتح الملف، وأضف أو احذف سجلات دون مغادرة التدفق.",
         },
       },
       {
@@ -902,7 +902,7 @@ export const projects: Project[] = [
     ],
     note: {
       en: "This is an academic desktop project. A real clinical deployment would need encryption at rest, audit logging, consent flows, and regulatory review before patient data could touch it.",
-      ar: "هذا مشروع أكاديمي لسطح المكتب. النشر السريري الحقيقي يحتاج تشفيراً عند التخزين وتسجيل تدقيق وتدفقات موافقة ومراجعة تنظيمية قبل لمس بيانات المرضى.",
+      ar: "هذا مشروع أكاديمي لسطح المكتب. النشر السريري الحقيقي يحتاج تشفيرا عند التخزين وتسجيل تدقيق وتدفقات موافقة ومراجعة تنظيمية قبل لمس بيانات المرضى.",
     },
     gallery: [
       {

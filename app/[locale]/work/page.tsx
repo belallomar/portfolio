@@ -48,7 +48,7 @@ export default async function WorkPage({
             </>
           ) : (
             <>
-              مبنيّ ليصمد أمام <span className="italic text-emerald">الواقع.</span>
+              مبني ليصمد أمام <span className="italic text-emerald">الواقع.</span>
             </>
           )
         }

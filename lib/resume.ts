@@ -24,7 +24,7 @@ export const resume = {
 
   experience: [
     {
-      role: { en: "AI & Coding Instructor", ar: "مُعَلِّم ذكاء اصطناعي وبرمجة" },
+      role: { en: "AI & Coding Instructor", ar: "معلم ذكاء اصطناعي وبرمجة" },
       org: { en: "ISchool", ar: "iSchool" },
       period: { en: "7/2025 - 9/2025", ar: "٧/٢٠٢٥ - ٩/٢٠٢٥" },
       bullets: [
@@ -34,7 +34,7 @@ export const resume = {
         },
         {
           en: "Achieved consistently high teaching evaluations, often reaching 100%.",
-          ar: "حقق تقييماً تعليمياً عالياً باستمرار، متأثراً غالباً بالمئة بالمئة.",
+          ar: "حقق تقييما تعليميا عاليا باستمرار، متأثرا غالبا بالمئة بالمئة.",
         },
         {
           en: "Designed engaging lesson plans blending theory with practical projects.",
@@ -49,15 +49,15 @@ export const resume = {
       bullets: [
         {
           en: "Conducted a one-week training camp for Egyptian secondary school teachers.",
-          ar: "أجريت معسكراً تدريبياً لمدة أسبوع لمعلمين في المدارس الثانوية المصرية.",
+          ar: "أجريت معسكرا تدريبيا لمدة أسبوع لمعلمين في المدارس الثانوية المصرية.",
         },
         {
           en: "Transformed environmental education content into interactive games for classroom use.",
-          ar: "حوّلت محتوى التعليم البيئي إلى ألعاب تفاعلية لاستخدامها في الفصول.",
+          ar: "حولت محتوى التعليم البيئي إلى ألعاب تفاعلية لاستخدامها في الفصول.",
         },
         {
           en: "Trained teachers on innovative teaching methods for sustainability education.",
-          ar: "درّبت المعلمين على أساليب تدريس مبتكرة للاستدامة.",
+          ar: "دربت المعلمين على أساليب تدريس مبتكرة للاستدامة.",
         },
       ],
     },
@@ -68,7 +68,7 @@ export const resume = {
       bullets: [
         {
           en: "Led a university team that secured a 150,000 EGP fund to develop smart bikes.",
-          ar: "قاد فريقاً جامعياً حصل على منحة مالية ١٥٠ ألف جنيه لتطوير دراجات ذكية.",
+          ar: "قاد فريقا جامعيا حصل على منحة مالية ١٥٠ ألف جنيه لتطوير دراجات ذكية.",
         },
         {
           en: "Designed the concept of converting regular bikes into smart, bike-connected systems.",
@@ -87,7 +87,7 @@ export const resume = {
         },
         {
           en: "Preprocessed data, engineered features, and optimized model performance.",
-          ar: "معالجت البيانات، وصممت الميزات، وحسّنت أداء النماذج.",
+          ar: "معالجت البيانات، وصممت الميزات، وحسنت أداء النماذج.",
         },
         {
           en: "Developed AI-powered question generation and feedback system.",
@@ -102,7 +102,7 @@ export const resume = {
       bullets: [
         {
           en: "Developed an ML model from scratch to detect cyberbullying in online platforms.",
-          ar: "طورت نموذجاً تعلم آلياً من الصفر لاكتشاف التنمر عبر المنصات الإلكترونية.",
+          ar: "طورت نموذجا تعلم آليا من الصفر لاكتشاف التنمر عبر المنصات الإلكترونية.",
         },
         {
           en: "Implemented NLP techniques to classify harmful content with high accuracy.",
@@ -165,7 +165,7 @@ export const resume = {
     },
     {
       en: "Sep 2023 - Present: Vice-President & Facilitator, Greenish Club, Ismailia - Led environmental projects",
-      ar: "سبتمبر 2023 - حتى الآن: نائب رئيس ومسّي، نادي Greenish، الإسماعيلية — قمت بقيادة مشاريع بيئية",
+      ar: "سبتمبر 2023 - حتى الآن: نائب رئيس ومسي، نادي Greenish، الإسماعيلية — قمت بقيادة مشاريع بيئية",
     },
   ],
 

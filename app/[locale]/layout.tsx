@@ -99,7 +99,7 @@ export default async function LocaleLayout({
             languageLabel: ui.nav.languageLabel[locale],
             available: ui.common.available[locale],
             brand: locale === "ar" ? "بلال وليد" : "Belal Walid",
-            role: locale === "ar" ? "ذكاء اصطناعي وتعلّم آلة" : "AI & Machine Learning",
+            role: locale === "ar" ? "ذكاء اصطناعي وتعلم آلة" : "AI & Machine Learning",
           }}
         />
         <main id="main" tabIndex={-1}>

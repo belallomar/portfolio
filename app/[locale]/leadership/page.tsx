@@ -37,7 +37,7 @@ export default async function LeadershipPage({
 
   const stats = [
     { value: "1,000+", label: locale === "en" ? "community members reached" : "عضو في مجتمعات قادها" },
-    { value: "54", label: locale === "en" ? "teachers trained across Egypt" : "معلماً دُرّبوا في مصر" },
+    { value: "54", label: locale === "en" ? "teachers trained across Egypt" : "معلما دربوا في مصر" },
     { value: "400", label: locale === "en" ? "applications reviewed" : "طلب تمت مراجعته" },
     { value: "3", label: locale === "en" ? "communities co-built" : "مجتمعات شارك في بنائها" },
   ];
@@ -222,7 +222,7 @@ export default async function LeadershipPage({
             <p className="max-w-xl text-[0.92rem] font-semibold leading-relaxed text-ink/70">
               {locale === "en"
                 ? "Looking for someone to run the room, train the team, or build the programme? That is the work I enjoy most."
-                : "تبحث عن من يدير القاعة أو يدرّب الفريق أو يبني البرنامج؟ هذا هو العمل الذي أستمتع به أكثر."}
+                : "تبحث عن من يدير القاعة أو يدرب الفريق أو يبني البرنامج؟ هذا هو العمل الذي أستمتع به أكثر."}
             </p>
             <Link href={localePath(locale, "/contact")} className="btn btn-ink">
               {ui.common.getInTouch[locale]}
