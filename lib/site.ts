@@ -23,7 +23,7 @@ export const experience: ExperienceItem[] = [
     role: { en: "Founder & AI / Simulation Lead", ar: "المؤسس وقائد الذكاء الاصطناعي والمحاكاة" },
     org: { en: "Biber — autonomous micro-mobility", ar: "Biber — التنقل الذكي" },
     period: { en: "2023 — present", ar: "٢٠٢٣ — الآن" },
-    location: { en: "Ismailia, Egypt", ar: "الإسماعيلية، مصر" },
+    location: { en: "Alexandria, Egypt", ar: "الإسكندرية، مصر" },
     summary: {
       en: "Building a smart-bike ecosystem: a Unity digital twin, a hive-mind dispatch engine, YOLOv9 perception, and a companion rider app.",
       ar: "بناء منظومة دراجات ذكية: توأم رقمي في Unity، ومحرك توزيع بعقل جماعي، ورؤية YOLOv9، وتطبيق مرافق للراكب.",
@@ -52,7 +52,7 @@ export const experience: ExperienceItem[] = [
     role: { en: "Co-founder & Technical Head", ar: "شريك مؤسس ورئيس تقني" },
     org: { en: "Microsoft Student Club — Suez Canal University", ar: "نادي مايكروسوفت الطلابي — جامعة قناة السويس" },
     period: { en: "2024 — present", ar: "٢٠٢٤ — الآن" },
-    location: { en: "Ismailia, Egypt", ar: "الإسماعيلية، مصر" },
+    location: { en: "Alexandria, Egypt", ar: "الإسكندرية، مصر" },
     summary: {
       en: "Co-built a technical community from zero with a quality-first admissions model, a year-long curriculum, and a university-wide competition.",
       ar: "شاركت في بناء مجتمع تقني من الصفر بنموذج قبول يضع الجودة أولاً، ومنهج يمتد عاماً، ومسابقة على مستوى الجامعة.",
@@ -106,7 +106,7 @@ export const experience: ExperienceItem[] = [
     role: { en: "AI Committee Member & Session Lead", ar: "عضو لجنة الذكاء الاصطناعي وقائد جلسات" },
     org: { en: "IEEE SCU Student Branch", ar: "فرع IEEE بجامعة قناة السويس" },
     period: { en: "2023 — 2025", ar: "٢٠٢٣ — ٢٠٢٥" },
-    location: { en: "Ismailia, Egypt", ar: "الإسماعيلية، مصر" },
+    location: { en: "Alexandria, Egypt", ar: "الإسكندرية، مصر" },
     summary: {
       en: "Started in logistics, earned Golden Member, then moved into the AI group to teach unsupervised learning and compete across the university.",
       ar: "بدأت في اللوجستيات وحصلت على العضوية الذهبية، ثم انتقلت إلى مجموعة الذكاء الاصطناعي لتدريس التعلم غير الموجّه والمنافسة على مستوى الجامعة.",
@@ -724,5 +724,5 @@ export const education = {
   degree: { en: "B.Sc. Computer Science", ar: "بكالوريوس علوم الحاسب" },
   school: { en: "Suez Canal University — Faculty of Science", ar: "جامعة قناة السويس — كلية العلوم" },
   period: { en: "Graduated 2025", ar: "تخرّج ٢٠٢٥" },
-  location: { en: "Ismailia, Egypt", ar: "الإسماعيلية، مصر" },
+  location: { en: "Alexandria, Egypt", ar: "الإسكندرية، مصر" },
 };

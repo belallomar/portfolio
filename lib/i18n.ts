@@ -32,8 +32,8 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/belall-omar-60b6a4237/",
   paper: "https://jocc.journals.ekb.eg/article_521598.html",
   location: {
-    en: "Ismailia, Egypt",
-    ar: "الإسماعيلية، مصر",
+    en: "Alexandria, Egypt",
+    ar: "الإسكندرية، مصر",
   } satisfies Localized,
   availability: {
     en: "Open to AI/ML roles & research collaborations",
@@ -48,8 +48,8 @@ export const ui = {
       ar: "بلال وليد — مهندس ذكاء اصطناعي وتعلّم آلة",
     },
     description: {
-      en: "Belal Walid Hussien is an AI and machine learning engineer from Ismailia, Egypt. Founder of Biber, builder of autonomous mobility systems, NLP tools, and communities.",
-      ar: "بلال وليد حسين، مهندس ذكاء اصطناعي وتعلّم آلة من الإسماعيلية، مصر. مؤسس Biber، وباني أنظمة التنقل الذاتي وأدوات معالجة اللغة والمجتمعات.",
+      en: "Belal Walid Hussien is an AI and machine learning engineer from Alexandria, Egypt. Founder of Biber, builder of autonomous mobility systems, NLP tools, and communities.",
+      ar: "بلال وليد حسين، مهندس ذكاء اصطناعي وتعلّم آلة من الإسكندرية، مصر. مؤسس Biber، وباني أنظمة التنقل الذاتي وأدوات معالجة اللغة والمجتمعات.",
     },
   },
   nav: {
@@ -113,8 +113,8 @@ export const ui = {
       eyebrow: { en: "AI & ML engineer · Founder · Community builder", ar: "مهندس ذكاء اصطناعي · مؤسس · باني مجتمعات" },
       title: { en: "I build systems that think, move, and connect.", ar: "أبني أنظمةً تفكّر، تتحرّك، وتتواصل." },
       intro: {
-        en: "I’m Belal Walid Hussien — an AI engineer from Ismailia, Egypt. I turn ambitious ideas into working systems: autonomous bike fleets, language models, NLP tools, and communities that outlast me.",
-        ar: "أنا بلال وليد حسين — مهندس ذكاء اصطناعي من الإسماعيلية، مصر. أحوّل الأفكار الطموحة إلى أنظمة تعمل فعلاً: أساطيل دراجات ذاتية، نماذج لغوية، أدوات لمعالجة اللغة، ومجتمعات تبقى بعدي.",
+        en: "I’m Belal Walid Hussien — an AI engineer from Alexandria, Egypt. I turn ambitious ideas into working systems: autonomous bike fleets, language models, NLP tools, and communities that outlast me.",
+        ar: "أنا بلال وليد حسين — مهندس ذكاء اصطناعي من الإسكندرية، مصر. أحوّل الأفكار الطموحة إلى أنظمة تعمل فعلاً: أساطيل دراجات ذاتية، نماذج لغوية، أدوات لمعالجة اللغة، ومجتمعات تبقى بعدي.",
       },
       availability: { en: "Open to AI/ML roles & research collaborations", ar: "متاح لأدوار الذكاء الاصطناعي والتعاون البحثي" },
       badge: { en: "Biber founder", ar: "مؤسس Biber" },
@@ -427,6 +427,10 @@ export const ui = {
     title: { en: "Belal Walid Hussien", ar: "بلال وليد حسين" },
     subtitle: { en: "AI & Machine Learning Engineer", ar: "مهندس ذكاء اصطناعي وتعلّم آلة" },
     profile: { en: "Profile", ar: "الملف" },
+    summary: { en: "Summary", ar: "الملخص" },
+    training: { en: "Training & Certifications", ar: "التدريب والشهادات" },
+    collegeProjects: { en: "College Projects", ar: "مشاريع الكلية" },
+    extracurricular: { en: "Extracurricular Activities", ar: "الأنشطة خارج المناهج" },
     experience: { en: "Experience", ar: "الخبرة" },
     projects: { en: "Selected projects", ar: "مشاريع مختارة" },
     education: { en: "Education", ar: "التعليم" },
