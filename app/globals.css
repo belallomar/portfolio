@@ -186,6 +186,9 @@ button:focus-visible,
   font-family: var(--font-arabic-display), "Traditional Arabic", serif;
   letter-spacing: 0;
   line-height: 1.18;
+  -webkit-text-stroke: 1px currentColor;
+  paint-order: stroke fill;
+  color: transparent;
 }
 
 [dir="rtl"] .display.display-latin {
@@ -247,6 +250,7 @@ button:focus-visible,
 
 .text-stroke {
   -webkit-text-stroke: 1px currentColor;
+  paint-order: stroke fill;
   color: transparent;
 }
 
