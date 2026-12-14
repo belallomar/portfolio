@@ -183,12 +183,9 @@ button:focus-visible,
 }
 
 [dir="rtl"] .display {
-  font-family: var(--font-arabic-display), "Traditional Arabic", serif;
+  font-family: var(--font-plex-ar), Tahoma, Arial, sans-serif;
   letter-spacing: 0;
-  line-height: 1.18;
-  -webkit-text-stroke: 1px currentColor;
-  paint-order: stroke fill;
-  color: transparent;
+  line-height: 1.3;
 }
 
 [dir="rtl"] .display.display-latin {
